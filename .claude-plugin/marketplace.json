@@ -1,0 +1,12 @@
+{
+  "name": "gameminion",
+  "owner": { "name": "Hyakuya07" },
+  "metadata": { "description": "GameMinion, the support MCP for vibe coders who want to build games in Godot" },
+  "plugins": [
+    {
+      "name": "gameminion",
+      "source": "./tools/gameminion",
+      "description": "Describe a game in your own words. Your agent draws it, builds it in Godot, plays it and improves it."
+    }
+  ]
+}

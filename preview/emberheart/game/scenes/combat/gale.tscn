@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/spells/wave.gd" id="s"]
+[ext_resource type="SpriteFrames" path="res://assets/effects/gale_wave.tres" id="art"]
+
+[sub_resource type="RectangleShape2D" id="r"]
+size = Vector2(24, 44)
+
+[node name="Gale" type="Area2D"]
+z_index = 5
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("s")
+speed = 210.0
+force = 330.0
+heavy = true
+damage = 2
+sweeps = true
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("art")
+autoplay = "default"
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+shape = SubResource("r")

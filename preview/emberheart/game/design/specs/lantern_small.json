@@ -1,0 +1,34 @@
+{
+ "kind": "sprite",
+ "name": "lantern_small",
+ "size": [14, 24],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [1, 1],
+   "rows": [
+    "....yy......",
+    "...yYYy.....",
+    "..yYYYYy....",
+    "..yHYYHy....",
+    "..yYwwYy....",
+    "..yYwwYy....",
+    "..yHYYHy....",
+    "..yyyyyy....",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "....mM......",
+    "...lmMM.....",
+    "..aabbbc...."
+   ]
+  }
+ }
+}

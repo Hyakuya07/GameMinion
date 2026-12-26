@@ -1,0 +1,46 @@
+[gd_resource type="SpriteFrames" load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/pip.png" id="sheet"]
+
+[sub_resource type="AtlasTexture" id="idle_down_0"]
+atlas = ExtResource("sheet")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="idle_down_1"]
+atlas = ExtResource("sheet")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="idle_down_2"]
+atlas = ExtResource("sheet")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="idle_down_3"]
+atlas = ExtResource("sheet")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="idle_down_4"]
+atlas = ExtResource("sheet")
+region = Rect2(128, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 3.5,
+"texture": SubResource("idle_down_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("idle_down_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("idle_down_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("idle_down_3")
+}, {
+"duration": 7.0,
+"texture": SubResource("idle_down_4")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 10.0
+}]

@@ -1,0 +1,29 @@
+{
+ "kind": "sprite",
+ "name": "fence",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": true,
+ "parts": {
+  "rails": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 6, 16, 2], "color": "M"},
+    {"type": "rect", "box": [0, 10, 16, 2], "color": "m"},
+    {"type": "line", "points": [[0, 6], [15, 6]], "color": "n"}
+   ]
+  },
+  "posts": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [2, 3, 3, 11], "color": "M"},
+    {"type": "rect", "box": [11, 3, 3, 11], "color": "M"},
+    {"type": "rect", "box": [4, 3, 1, 11], "color": "m"},
+    {"type": "rect", "box": [13, 3, 1, 11], "color": "m"},
+    {"type": "pixels", "points": [[2, 3, "n"], [3, 3, "n"], [11, 3, "n"], [12, 3, "n"]]}
+   ]
+  }
+ },
+ "family": "fence",
+ "footprint": [16, 4]
+}

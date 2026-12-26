@@ -1,0 +1,170 @@
+{
+ "kind": "sprite",
+ "name": "cottage",
+ "size": [64, 64],
+ "outline": "k",
+ "repeats": false,
+ "parts": {
+  "wall": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [8, 36, 48, 24], "color": "n"},
+    {"type": "rect", "box": [8, 36, 48, 3], "color": "M"},
+    {"type": "rect", "box": [8, 57, 48, 3], "color": "a"},
+    {"type": "line", "points": [[14, 40], [17, 40]], "color": "M"},
+    {"type": "line", "points": [[40, 40], [43, 40]], "color": "M"},
+    {"type": "line", "points": [[47, 40], [50, 40]], "color": "M"},
+    {"type": "rect", "box": [8, 36, 3, 24], "color": "m"},
+    {"type": "rect", "box": [26, 36, 3, 24], "color": "m"},
+    {"type": "rect", "box": [38, 36, 3, 24], "color": "m"},
+    {"type": "rect", "box": [53, 36, 3, 24], "color": "m"},
+    {
+     "type": "pixels",
+     "points": [
+      [9, 57, "b"],
+      [13, 57, "b"],
+      [17, 57, "b"],
+      [21, 57, "b"],
+      [25, 57, "b"],
+      [29, 57, "b"],
+      [33, 57, "b"],
+      [37, 57, "b"],
+      [41, 57, "b"],
+      [45, 57, "b"],
+      [49, 57, "b"],
+      [53, 57, "b"]
+     ]
+    }
+   ]
+  },
+  "chimney": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [44, 3, 9, 14], "color": "a"},
+    {"type": "rect", "box": [44, 3, 6, 14], "color": "b"},
+    {"type": "rect", "box": [43, 2, 11, 3], "color": "c"},
+    {"type": "line", "points": [[44, 9], [52, 9]], "color": "a"},
+    {"type": "line", "points": [[44, 13], [52, 13]], "color": "a"}
+   ]
+  },
+  "roof": {
+   "at": [0, 0],
+   "shapes": [{"type": "polygon", "points": [[12, 9], [51, 9], [60, 35], [3, 35]], "color": "q"}]
+  },
+  "shingles": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "line", "points": [[11, 13], [52, 13]], "color": "R"},
+    {"type": "line", "points": [[9, 17], [54, 17]], "color": "R"},
+    {"type": "line", "points": [[8, 21], [55, 21]], "color": "R"},
+    {"type": "line", "points": [[6, 25], [57, 25]], "color": "R"},
+    {"type": "line", "points": [[5, 29], [58, 29]], "color": "R"},
+    {"type": "line", "points": [[4, 33], [59, 33]], "color": "R"},
+    {"type": "line", "points": [[14, 9], [14, 12]], "color": "R"},
+    {"type": "line", "points": [[20, 9], [20, 12]], "color": "R"},
+    {"type": "line", "points": [[26, 9], [26, 12]], "color": "R"},
+    {"type": "line", "points": [[32, 9], [32, 12]], "color": "R"},
+    {"type": "line", "points": [[38, 9], [38, 12]], "color": "R"},
+    {"type": "line", "points": [[44, 9], [44, 12]], "color": "R"},
+    {"type": "line", "points": [[50, 9], [50, 12]], "color": "R"},
+    {"type": "line", "points": [[10, 13], [10, 16]], "color": "R"},
+    {"type": "line", "points": [[16, 13], [16, 16]], "color": "R"},
+    {"type": "line", "points": [[22, 13], [22, 16]], "color": "R"},
+    {"type": "line", "points": [[28, 13], [28, 16]], "color": "R"},
+    {"type": "line", "points": [[34, 13], [34, 16]], "color": "R"},
+    {"type": "line", "points": [[40, 13], [40, 16]], "color": "R"},
+    {"type": "line", "points": [[46, 13], [46, 16]], "color": "R"},
+    {"type": "line", "points": [[52, 13], [52, 16]], "color": "R"},
+    {"type": "line", "points": [[12, 17], [12, 20]], "color": "R"},
+    {"type": "line", "points": [[18, 17], [18, 20]], "color": "R"},
+    {"type": "line", "points": [[24, 17], [24, 20]], "color": "R"},
+    {"type": "line", "points": [[30, 17], [30, 20]], "color": "R"},
+    {"type": "line", "points": [[36, 17], [36, 20]], "color": "R"},
+    {"type": "line", "points": [[42, 17], [42, 20]], "color": "R"},
+    {"type": "line", "points": [[48, 17], [48, 20]], "color": "R"},
+    {"type": "line", "points": [[8, 21], [8, 24]], "color": "R"},
+    {"type": "line", "points": [[14, 21], [14, 24]], "color": "R"},
+    {"type": "line", "points": [[20, 21], [20, 24]], "color": "R"},
+    {"type": "line", "points": [[26, 21], [26, 24]], "color": "R"},
+    {"type": "line", "points": [[32, 21], [32, 24]], "color": "R"},
+    {"type": "line", "points": [[38, 21], [38, 24]], "color": "R"},
+    {"type": "line", "points": [[44, 21], [44, 24]], "color": "R"},
+    {"type": "line", "points": [[50, 21], [50, 24]], "color": "R"},
+    {"type": "line", "points": [[10, 25], [10, 28]], "color": "R"},
+    {"type": "line", "points": [[16, 25], [16, 28]], "color": "R"},
+    {"type": "line", "points": [[22, 25], [22, 28]], "color": "R"},
+    {"type": "line", "points": [[28, 25], [28, 28]], "color": "R"},
+    {"type": "line", "points": [[34, 25], [34, 28]], "color": "R"},
+    {"type": "line", "points": [[40, 25], [40, 28]], "color": "R"},
+    {"type": "line", "points": [[46, 25], [46, 28]], "color": "R"},
+    {"type": "line", "points": [[52, 25], [52, 28]], "color": "R"},
+    {"type": "line", "points": [[6, 29], [6, 32]], "color": "R"},
+    {"type": "line", "points": [[12, 29], [12, 32]], "color": "R"},
+    {"type": "line", "points": [[18, 29], [18, 32]], "color": "R"},
+    {"type": "line", "points": [[24, 29], [24, 32]], "color": "R"},
+    {"type": "line", "points": [[30, 29], [30, 32]], "color": "R"},
+    {"type": "line", "points": [[36, 29], [36, 32]], "color": "R"},
+    {"type": "line", "points": [[42, 29], [42, 32]], "color": "R"},
+    {"type": "line", "points": [[48, 29], [48, 32]], "color": "R"},
+    {"type": "line", "points": [[54, 29], [54, 32]], "color": "R"},
+    {"type": "line", "points": [[12, 9], [51, 9]], "color": "Q"},
+    {"type": "line", "points": [[13, 10], [50, 10]], "color": "Q"},
+    {"type": "pixels", "points": [[16, 10, "Q"], [17, 10, "Q"]]},
+    {"type": "pixels", "points": [[28, 10, "Q"], [29, 10, "Q"]]},
+    {"type": "pixels", "points": [[12, 14, "Q"], [13, 14, "Q"]]},
+    {"type": "pixels", "points": [[24, 14, "Q"], [25, 14, "Q"]]},
+    {"type": "pixels", "points": [[36, 14, "Q"], [37, 14, "Q"]]},
+    {"type": "pixels", "points": [[14, 18, "Q"], [15, 18, "Q"]]},
+    {"type": "pixels", "points": [[26, 18, "Q"], [27, 18, "Q"]]},
+    {"type": "pixels", "points": [[38, 18, "Q"], [39, 18, "Q"]]},
+    {"type": "pixels", "points": [[10, 22, "Q"], [11, 22, "Q"]]},
+    {"type": "pixels", "points": [[22, 22, "Q"], [23, 22, "Q"]]},
+    {"type": "pixels", "points": [[34, 22, "Q"], [35, 22, "Q"]]},
+    {"type": "pixels", "points": [[12, 26, "Q"], [13, 26, "Q"]]},
+    {"type": "pixels", "points": [[24, 26, "Q"], [25, 26, "Q"]]},
+    {"type": "pixels", "points": [[36, 26, "Q"], [37, 26, "Q"]]},
+    {"type": "pixels", "points": [[8, 30, "Q"], [9, 30, "Q"]]},
+    {"type": "pixels", "points": [[20, 30, "Q"], [21, 30, "Q"]]},
+    {"type": "pixels", "points": [[32, 30, "Q"], [33, 30, "Q"]]},
+    {"type": "line", "points": [[3, 35], [60, 35]], "color": "r"},
+    {"type": "line", "points": [[4, 36], [59, 36]], "color": "r"}
+   ]
+  },
+  "door": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [29, 43, 9, 17], "color": "l"},
+    {"type": "rect", "box": [30, 44, 7, 16], "color": "m"},
+    {"type": "line", "points": [[32, 45], [32, 59]], "color": "M"},
+    {"type": "line", "points": [[35, 45], [35, 59]], "color": "M"},
+    {"type": "pixels", "points": [[35, 52, "Y"]]},
+    {"type": "rect", "box": [28, 60, 11, 2], "color": "b"}
+   ]
+  },
+  "window": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [13, 42, 11, 10], "color": "m"},
+    {"type": "rect", "box": [14, 43, 9, 8], "color": "Y"},
+    {"type": "rect", "box": [14, 43, 9, 3], "color": "n"},
+    {"type": "line", "points": [[18, 43], [18, 50]], "color": "m"},
+    {"type": "line", "points": [[14, 47], [22, 47]], "color": "m"},
+    {"type": "rect", "box": [12, 52, 13, 2], "color": "M"}
+   ]
+  },
+  "window2": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [42, 42, 11, 10], "color": "m"},
+    {"type": "rect", "box": [43, 43, 9, 8], "color": "Y"},
+    {"type": "rect", "box": [43, 43, 9, 3], "color": "n"},
+    {"type": "line", "points": [[47, 43], [47, 50]], "color": "m"},
+    {"type": "line", "points": [[43, 47], [51, 47]], "color": "m"},
+    {"type": "rect", "box": [41, 52, 13, 2], "color": "M"},
+    {"type": "pixels", "points": [[42, 51, "q"], [45, 51, "q"], [49, 51, "q"], [52, 51, "q"]]},
+    {"type": "pixels", "points": [[43, 51, "F"], [46, 51, "F"], [48, 51, "F"], [51, 51, "F"]]}
+   ]
+  }
+ },
+ "footprint": [56, 22]
+}

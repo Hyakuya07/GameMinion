@@ -1,0 +1,27 @@
+{
+ "kind": "sprite",
+ "name": "icon_charm_acorn",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [3, 1],
+   "rows": [
+    "....ll....",
+    "...mMM....",
+    ".mMMnMMMm.",
+    "mMnMMnMMMm",
+    "mMMnMMnMMm",
+    "lmmmmmmmml",
+    ".yYYYyyyy.",
+    ".yYwYyyyy.",
+    ".yYYyyyyl.",
+    "..yYyyyl..",
+    "...yyyl...",
+    "....yl...."
+   ]
+  }
+ }
+}

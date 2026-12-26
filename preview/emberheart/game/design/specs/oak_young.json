@@ -1,0 +1,39 @@
+{
+ "kind": "sprite",
+ "name": "oak_young",
+ "size": [28, 34],
+ "outline": {"default": "k", "g": "g", "f": "g", "F": "g", "G": "g"},
+ "repeats": true,
+ "parts": {
+  "trunk": {
+   "at": [9, 22],
+   "rows": [
+    "..lmMMml..",
+    "..lmMMml..",
+    "..lmMnml..",
+    "..lmMMml..",
+    ".lmmMMmml.",
+    "lmmMlMmmll"
+   ]
+  },
+  "canopy": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "ellipse", "box": [3, 9, 14, 14], "color": "g"},
+    {"type": "ellipse", "box": [11, 9, 14, 14], "color": "g"},
+    {"type": "ellipse", "box": [7, 2, 14, 14], "color": "g"},
+    {"type": "ellipse", "box": [7, 2, 13, 12], "color": "f"},
+    {"type": "ellipse", "box": [8, 3, 10, 9], "color": "F"},
+    {"type": "pixels", "points": [[10, 5, "G"], [11, 5, "G"], [10, 6, "G"], [13, 4, "G"], [14, 7, "G"]]},
+    {"type": "ellipse", "box": [3, 9, 13, 12], "color": "f"},
+    {"type": "ellipse", "box": [4, 10, 10, 9], "color": "F"},
+    {"type": "pixels", "points": [[6, 12, "G"], [7, 12, "G"], [6, 13, "G"], [9, 11, "G"], [10, 14, "G"]]},
+    {"type": "ellipse", "box": [11, 9, 13, 12], "color": "f"},
+    {"type": "ellipse", "box": [12, 10, 10, 9], "color": "F"},
+    {"type": "pixels", "points": [[14, 12, "G"], [15, 12, "G"], [14, 13, "G"], [17, 11, "G"], [18, 14, "G"]]}
+   ]
+  }
+ },
+ "family": "oak",
+ "footprint": [8, 5]
+}

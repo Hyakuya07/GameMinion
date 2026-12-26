@@ -1,0 +1,20 @@
+{
+ "kind": "sprite",
+ "name": "rubble",
+ "size": [24, 16],
+ "outline": "k",
+ "repeats": true,
+ "footprint": [18, 6],
+ "parts": {
+  "r": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "polygon", "points": [[2, 13], [4, 7], [10, 5], [13, 9], [13, 14], [3, 14]], "color": "V"},
+    {"type": "polygon", "points": [[4, 8], [9, 6], [10, 8], [5, 10]], "color": "x"},
+    {"type": "polygon", "points": [[13, 14], [14, 9], [18, 8], [21, 11], [21, 14]], "color": "v"},
+    {"type": "line", "points": [[15, 9], [18, 9]], "color": "x"},
+    {"type": "line", "points": [[4, 13], [12, 13]], "color": "m"}
+   ]
+  }
+ }
+}

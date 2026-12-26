@@ -1,0 +1,19 @@
+{
+ "kind": "sprite",
+ "name": "panel_hot",
+ "size": [24, 24],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 0, 24, 24], "color": "k"},
+    {"type": "rect", "box": [1, 1, 22, 22], "color": "Y"},
+    {"type": "rect", "box": [2, 2, 20, 20], "color": "w"},
+    {"type": "rect", "box": [3, 3, 18, 18], "color": "O"}
+   ]
+  }
+ }
+}

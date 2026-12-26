@@ -1,0 +1,32 @@
+{
+ "kind": "sprite",
+ "name": "rock_falling",
+ "size": [22, 22],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {
+     "type": "polygon",
+     "points": [[7, 0], [15, 0], [21, 6], [21, 14], [15, 21], [6, 21], [0, 14], [0, 6]],
+     "color": "k"
+    },
+    {
+     "type": "polygon",
+     "points": [[7, 1], [15, 1], [20, 6], [20, 14], [15, 20], [6, 20], [1, 14], [1, 6]],
+     "color": "a"
+    },
+    {
+     "type": "polygon",
+     "points": [[7, 1], [15, 1], [18, 6], [14, 14], [5, 16], [1, 12], [1, 6]],
+     "color": "b"
+    },
+    {"type": "polygon", "points": [[7, 2], [13, 2], [11, 6], [4, 8], [3, 6]], "color": "c"},
+    {"type": "line", "points": [[12, 10], [15, 13], [13, 17]], "color": "k"}
+   ]
+  }
+ }
+}

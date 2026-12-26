@@ -1,0 +1,34 @@
+{
+ "kind": "sprite",
+ "name": "bush_berry",
+ "size": [20, 16],
+ "outline": "g",
+ "repeats": true,
+ "parts": {
+  "b": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "ellipse", "box": [1, 5, 10, 10], "color": "g"},
+    {"type": "ellipse", "box": [9, 5, 10, 10], "color": "g"},
+    {"type": "ellipse", "box": [5, 2, 10, 10], "color": "g"},
+    {"type": "ellipse", "box": [5, 2, 9, 8], "color": "f"},
+    {"type": "ellipse", "box": [6, 3, 7, 6], "color": "F"},
+    {"type": "pixels", "points": [[7, 4, "G"], [8, 4, "G"], [7, 5, "G"], [10, 3, "G"], [11, 6, "G"]]},
+    {"type": "ellipse", "box": [1, 5, 9, 8], "color": "f"},
+    {"type": "ellipse", "box": [2, 6, 7, 6], "color": "F"},
+    {"type": "pixels", "points": [[3, 7, "G"], [4, 7, "G"], [3, 8, "G"], [6, 6, "G"], [7, 9, "G"]]},
+    {"type": "ellipse", "box": [9, 5, 9, 8], "color": "f"},
+    {"type": "ellipse", "box": [10, 6, 7, 6], "color": "F"},
+    {"type": "pixels", "points": [[11, 7, "G"], [12, 7, "G"], [11, 8, "G"], [14, 6, "G"], [15, 9, "G"]]}
+   ]
+  },
+  "f": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "pixels", "points": [[5, 9, "q"], [9, 5, "q"], [13, 11, "q"], [15, 8, "q"], [9, 11, "q"]]},
+    {"type": "pixels", "points": [[5, 8, "Q"], [9, 4, "Q"], [15, 7, "Q"]]}
+   ]
+  }
+ },
+ "family": "bush"
+}

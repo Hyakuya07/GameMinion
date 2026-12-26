@@ -1,0 +1,108 @@
+{
+ "kind": "effect",
+ "name": "frost_gather",
+ "size": [32, 32],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 40,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 11,
+       "outer": 15,
+       "jitter": 0.4,
+       "seed": 2,
+       "color": "i",
+       "size": 2,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 40,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 7,
+       "outer": 11,
+       "jitter": 0.4,
+       "seed": 3,
+       "color": "p",
+       "size": 2,
+       "squash": 1
+      },
+      {"type": "ellipse", "box": [14, 14, 4, 4], "color": "i"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 40,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [16, 16], "radius": 6, "width": 1, "color": "p", "squash": 1},
+      {"type": "ellipse", "box": [12, 12, 8, 8], "color": "i"},
+      {"type": "ellipse", "box": [14, 14, 4, 4], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "burst",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 3,
+       "outer": 13,
+       "width": 3,
+       "seed": 4,
+       "color": "p",
+       "jitter": 0.3,
+       "squash": 1
+      },
+      {"type": "ellipse", "box": [11, 11, 10, 10], "color": "i"},
+      {"type": "ellipse", "box": [13, 13, 6, 6], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 9,
+       "outer": 14,
+       "jitter": 0.4,
+       "seed": 5,
+       "color": "p",
+       "size": 1,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

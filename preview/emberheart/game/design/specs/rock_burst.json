@@ -1,0 +1,102 @@
+{
+ "kind": "effect",
+ "name": "rock_burst",
+ "size": [40, 40],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {"ms": 35, "parts": {"fx": {"shapes": [{"type": "ellipse", "box": [12, 16, 16, 12], "color": "w"}]}}},
+  {
+   "ms": 45,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [8, 14, 8, 8], "color": "a"},
+      {"type": "ellipse", "box": [8, 14, 6, 6], "color": "b"},
+      {"type": "pixels", "points": [[11, 16, "c"], [10, 17, "c"]]},
+      {"type": "ellipse", "box": [22, 12, 10, 10], "color": "a"},
+      {"type": "ellipse", "box": [22, 12, 8, 8], "color": "b"},
+      {"type": "pixels", "points": [[26, 15, "c"], [25, 16, "c"]]},
+      {"type": "ellipse", "box": [16, 22, 8, 8], "color": "a"},
+      {"type": "ellipse", "box": [16, 22, 6, 6], "color": "b"},
+      {"type": "pixels", "points": [[19, 24, "c"], [18, 25, "c"]]},
+      {
+       "type": "burst",
+       "center": [20, 22],
+       "count": 8,
+       "inner": 2,
+       "outer": 17,
+       "seed": 2,
+       "squash": 1,
+       "size": 1,
+       "jitter": 0.3,
+       "width": 4,
+       "turn": 0,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [5, 11, 6, 6], "color": "a"},
+      {"type": "ellipse", "box": [5, 11, 4, 4], "color": "b"},
+      {"type": "pixels", "points": [[7, 12, "c"], [6, 13, "c"]]},
+      {"type": "ellipse", "box": [28, 9, 8, 8], "color": "a"},
+      {"type": "ellipse", "box": [28, 9, 6, 6], "color": "b"},
+      {"type": "pixels", "points": [[31, 11, "c"], [30, 12, "c"]]},
+      {"type": "ellipse", "box": [18, 28, 6, 6], "color": "a"},
+      {"type": "ellipse", "box": [18, 28, 4, 4], "color": "b"},
+      {"type": "pixels", "points": [[20, 29, "c"], [19, 30, "c"]]},
+      {"type": "ellipse", "box": [13, 15, 14, 10], "color": "V"},
+      {"type": "ellipse", "box": [15, 16, 10, 6], "color": "x"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 55,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 16, 4, 4], "color": "a"},
+      {"type": "ellipse", "box": [3, 16, 2, 2], "color": "b"},
+      {"type": "pixels", "points": [[4, 16, "c"], [3, 17, "c"]]},
+      {"type": "ellipse", "box": [32, 17, 6, 6], "color": "a"},
+      {"type": "ellipse", "box": [32, 17, 4, 4], "color": "b"},
+      {"type": "pixels", "points": [[34, 18, "c"], [33, 19, "c"]]},
+      {"type": "ellipse", "box": [10, 14, 8, 6], "color": "x"},
+      {"type": "ellipse", "box": [22, 15, 8, 6], "color": "x"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [20, 22],
+       "count": 9,
+       "inner": 9,
+       "outer": 18,
+       "seed": 3,
+       "squash": 1,
+       "size": 2,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "v"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

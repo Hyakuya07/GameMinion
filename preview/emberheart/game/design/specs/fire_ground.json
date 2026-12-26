@@ -1,0 +1,77 @@
+{
+ "kind": "effect",
+ "name": "fire_ground",
+ "size": [32, 24],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 110,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [4, 14, 24, 8], "color": "l"},
+      {"type": "ellipse", "box": [8, 16, 16, 4], "color": "r"},
+      {"type": "polygon", "points": [[6, 18], [12, 18], [10, 10]], "color": "q"},
+      {"type": "polygon", "points": [[13, 18], [19, 18], [15, 6]], "color": "q"},
+      {"type": "polygon", "points": [[20, 18], [26, 18], [23, 11]], "color": "q"},
+      {"type": "polygon", "points": [[8, 18], [10, 18], [10, 14]], "color": "Y"},
+      {"type": "polygon", "points": [[15, 18], [17, 18], [15, 12]], "color": "Y"},
+      {"type": "polygon", "points": [[22, 18], [24, 18], [23, 15]], "color": "Y"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 110,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [4, 14, 24, 8], "color": "l"},
+      {"type": "ellipse", "box": [8, 16, 16, 4], "color": "r"},
+      {"type": "polygon", "points": [[6, 18], [12, 18], [8, 8]], "color": "q"},
+      {"type": "polygon", "points": [[13, 18], [19, 18], [17, 9]], "color": "q"},
+      {"type": "polygon", "points": [[20, 18], [26, 18], [24, 9]], "color": "q"},
+      {"type": "polygon", "points": [[8, 18], [10, 18], [8, 13]], "color": "Y"},
+      {"type": "polygon", "points": [[15, 18], [17, 18], [17, 14]], "color": "Y"},
+      {"type": "polygon", "points": [[22, 18], [24, 18], [24, 14]], "color": "Y"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 110,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [4, 14, 24, 8], "color": "l"},
+      {"type": "ellipse", "box": [8, 16, 16, 4], "color": "r"},
+      {"type": "polygon", "points": [[6, 18], [12, 18], [9, 11]], "color": "q"},
+      {"type": "polygon", "points": [[13, 18], [19, 18], [17, 5]], "color": "q"},
+      {"type": "polygon", "points": [[20, 18], [26, 18], [22, 12]], "color": "q"},
+      {"type": "polygon", "points": [[8, 18], [10, 18], [9, 15]], "color": "Y"},
+      {"type": "polygon", "points": [[15, 18], [17, 18], [17, 12]], "color": "Y"},
+      {"type": "polygon", "points": [[22, 18], [24, 18], [22, 15]], "color": "Y"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 110,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [4, 14, 24, 8], "color": "l"},
+      {"type": "ellipse", "box": [8, 16, 16, 4], "color": "r"},
+      {"type": "polygon", "points": [[6, 18], [12, 18], [10, 9]], "color": "q"},
+      {"type": "polygon", "points": [[13, 18], [19, 18], [16, 8]], "color": "q"},
+      {"type": "polygon", "points": [[20, 18], [26, 18], [22, 8]], "color": "q"},
+      {"type": "polygon", "points": [[8, 18], [10, 18], [10, 14]], "color": "Y"},
+      {"type": "polygon", "points": [[15, 18], [17, 18], [16, 13]], "color": "Y"},
+      {"type": "polygon", "points": [[22, 18], [24, 18], [22, 13]], "color": "Y"}
+     ]
+    }
+   }
+  }
+ ]
+}

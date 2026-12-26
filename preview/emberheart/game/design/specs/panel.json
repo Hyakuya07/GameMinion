@@ -1,0 +1,32 @@
+{
+ "kind": "sprite",
+ "name": "panel",
+ "size": [24, 24],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 0, 24, 24], "color": "k"},
+    {"type": "rect", "box": [1, 1, 22, 22], "color": "y"},
+    {"type": "rect", "box": [2, 2, 20, 20], "color": "k"},
+    {"type": "rect", "box": [3, 3, 18, 18], "color": "o"},
+    {
+     "type": "pixels",
+     "points": [
+      [1, 1, "Y"],
+      [2, 1, "Y"],
+      [3, 1, "Y"],
+      [1, 2, "Y"],
+      [1, 3, "Y"],
+      [22, 22, "Y"],
+      [21, 22, "Y"],
+      [22, 21, "Y"]
+     ]
+    }
+   ]
+  }
+ }
+}

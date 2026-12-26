@@ -1,0 +1,150 @@
+{
+ "kind": "tileset",
+ "name": "hollow",
+ "size": 16,
+ "tiles": {
+  "snow": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "b"}]},
+    "m": {
+     "at": [0, 0],
+     "shapes": [{"type": "pixels", "points": [[3, 4, "a"], [4, 5, "a"], [11, 11, "c"], [12, 11, "c"]]}]
+    }
+   }
+  },
+  "snow_plain": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "b"}]},
+    "m": {"at": [0, 0], "shapes": [{"type": "pixels", "points": [[9, 3, "c"], [10, 3, "c"], [5, 12, "a"]]}]}
+   }
+  },
+  "snow_blades": {
+   "from": "snow_plain",
+   "parts": {
+    "t": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [[2, 3, "d"], [4, 3, "d"], [3, 4, "t"], [11, 8, "d"], [13, 8, "d"], [12, 9, "t"]]
+      }
+     ]
+    }
+   }
+  },
+  "snow_drift": {
+   "from": "snow_plain",
+   "parts": {"t": {"at": [2, 5], "rows": ["............", "...ccccc....", ".cccwwccccc.", "...ccccccc.."]}}
+  },
+  "snow_specks": {
+   "from": "snow",
+   "parts": {
+    "t": {
+     "at": [0, 0],
+     "shapes": [{"type": "pixels", "points": [[6, 6, "w"], [13, 4, "w"], [2, 11, "w"], [9, 13, "c"], [10, 7, "c"]]}]
+    }
+   }
+  },
+  "snow_flower": {
+   "from": "snow_plain",
+   "parts": {
+    "t": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [
+        [4, 4, "i"],
+        [3, 5, "i"],
+        [5, 5, "i"],
+        [4, 6, "i"],
+        [4, 5, "w"],
+        [4, 8, "t"],
+        [11, 10, "i"],
+        [10, 11, "i"],
+        [12, 11, "i"],
+        [11, 12, "i"],
+        [11, 11, "w"]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "ice_dirt": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "v"}]},
+    "m": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [[3, 3, "V"], [4, 3, "V"], [11, 9, "c"], [12, 9, "c"], [8, 12, "m"], [9, 12, "m"]]
+      }
+     ]
+    }
+   }
+  },
+  "ice_dirt_stones": {
+   "from": "ice_dirt",
+   "parts": {
+    "n": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [[6, 6, "b"], [7, 6, "c"], [12, 3, "b"], [6, 7, "a"], [7, 7, "a"], [12, 4, "a"]]
+      }
+     ]
+    }
+   }
+  },
+  "water": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "O"}]},
+    "w": {
+     "at": [0, 0],
+     "shapes": [
+      {"type": "line", "points": [[3, 5], [6, 5]], "color": "P"},
+      {"type": "line", "points": [[10, 11], [13, 11]], "color": "o"}
+     ]
+    }
+   }
+  },
+  "water_glint": {"from": "water", "parts": {"g": {"at": [3, 7], "rows": ["..iii.", "iiwwii", ".iiii."]}}}
+ },
+ "blends": {
+  "path": {"fill": ["ice_dirt", "ice_dirt_stones"], "edge": ["a"], "rim": "c", "wobble": 1.6},
+  "water": {
+   "fill": [
+    "water",
+    "water_glint"
+   ],
+   "edge": [
+    "w",
+    "i"
+   ],
+   "top_edge": [
+    "a",
+    "o",
+    "O"
+   ],
+   "rim": "c",
+   "wobble": 1.4
+  }
+ },
+ "solid": [
+  "water",
+  "water_glint",
+  "water_3",
+  "water_5",
+  "water_6",
+  "water_7",
+  "water_9",
+  "water_10",
+  "water_11",
+  "water_12",
+  "water_13",
+  "water_14"
+ ]
+}

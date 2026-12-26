@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://vwdfwhuef44q"
+path="res://.godot/imported/title_red.fnt-20c6c5ea42701018b60a38e5f5ab86c4.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/title_red.fnt"
+dest_files=["res://.godot/imported/title_red.fnt-20c6c5ea42701018b60a38e5f5ab86c4.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

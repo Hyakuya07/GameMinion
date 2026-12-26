@@ -1,0 +1,18 @@
+{
+ "kind": "sprite",
+ "name": "boss_fill",
+ "size": [160, 4],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 0, 160, 4], "color": "R"},
+    {"type": "rect", "box": [0, 0, 160, 2], "color": "q"},
+    {"type": "rect", "box": [0, 0, 160, 1], "color": "Q"}
+   ]
+  }
+ }
+}

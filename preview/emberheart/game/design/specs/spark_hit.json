@@ -1,0 +1,98 @@
+{
+ "kind": "effect",
+ "name": "spark_hit",
+ "size": [40, 40],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {"ms": 35, "parts": {"fx": {"shapes": [{"type": "ellipse", "box": [14, 14, 12, 12], "color": "w"}]}}},
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "burst",
+       "center": [20, 20],
+       "count": 7,
+       "inner": 4,
+       "outer": 19,
+       "width": 5,
+       "seed": 2,
+       "color": "y",
+       "jitter": 0.3,
+       "squash": 1
+      },
+      {
+       "type": "burst",
+       "center": [20, 20],
+       "count": 7,
+       "inner": 3,
+       "outer": 15,
+       "width": 5,
+       "seed": 2,
+       "color": "Y",
+       "jitter": 0.3,
+       "squash": 1
+      },
+      {"type": "ellipse", "box": [14, 14, 12, 12], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "burst",
+       "center": [20, 20],
+       "count": 6,
+       "inner": 8,
+       "outer": 18,
+       "width": 3,
+       "seed": 6,
+       "color": "Y",
+       "jitter": 0.3,
+       "squash": 1
+      },
+      {
+       "type": "dots",
+       "center": [20, 20],
+       "count": 6,
+       "inner": 8,
+       "outer": 16,
+       "jitter": 0.4,
+       "seed": 2,
+       "color": "w",
+       "size": 2,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [20, 20],
+       "count": 9,
+       "inner": 10,
+       "outer": 19,
+       "jitter": 0.4,
+       "seed": 4,
+       "color": "y",
+       "size": 1,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

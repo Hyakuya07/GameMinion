@@ -1,0 +1,9 @@
+{
+ "kind": "sprite",
+ "name": "boss_lag",
+ "size": [160, 4],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {"p": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 160, 4], "color": "Y"}]}}
+}

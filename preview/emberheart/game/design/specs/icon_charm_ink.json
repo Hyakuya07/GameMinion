@@ -1,0 +1,27 @@
+{
+ "kind": "sprite",
+ "name": "icon_charm_ink",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [3, 1],
+   "rows": [
+    "...MMM....",
+    "...mMm....",
+    "...cwc....",
+    "...cwc....",
+    "..cwwbc...",
+    ".cwRRRbc..",
+    "cwRqRRRRb.",
+    "cRqqRRRRb.",
+    "cRqRRRRrb.",
+    "cRRRRRrrb.",
+    ".bRRRrrb..",
+    "..bbbbb..."
+   ]
+  }
+ }
+}

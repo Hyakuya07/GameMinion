@@ -1,0 +1,57 @@
+{
+ "kind": "map",
+ "name": "ruins_gate",
+ "tileset": "ruins",
+ "seed": 71,
+ "zones": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TT........................TT",
+  "T..........................T",
+  "T..................pp......T",
+  "T.................pppp.....T",
+  "T..........................T",
+  "T..........................T",
+  "T..........................T",
+  "...........................T",
+  "T..........................T",
+  "T...........................",
+  "T....pp....................T",
+  "T...pppp...................T",
+  "T....pp.............~~.....T",
+  "T...................~~~....T",
+  "TT........................TT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "ground": {"slab": 6.0, "slab_half": 3.0, "slab_low": 3.0},
+ "blends": {"path": "p", "water": "~"},
+ "accents": {"tiles": {"slab_crack": 4, "slab_moss": 3, "slab_ember": 1}, "cover": 0.3, "patch": 3},
+ "scatter": [
+  {
+   "sprites": {"pillar": 4, "pillar_broken": 3, "pillar_vine": 2, "pillar_burnt": 2},
+   "on": "T",
+   "density": 0.4,
+   "cluster": 0,
+   "gap": 1,
+   "jitter": 2
+  },
+  {
+   "sprites": {"rubble": 4, "rock_split": 1, "bush_small": 2},
+   "on": "T",
+   "density": 0.2,
+   "cluster": 0.4,
+   "gap": 0,
+   "jitter": 4
+  },
+  {
+   "sprites": {"rubble": 3, "pillar_broken": 2},
+   "on": ".",
+   "density": 0.016,
+   "cluster": 0.1,
+   "gap": 2,
+   "margin": 1
+  }
+ ],
+ "place": [["pillar", 150, 120], ["pillar_burnt", 150, 196], ["pillar_vine", 300, 120], ["pillar", 300, 196]]
+}

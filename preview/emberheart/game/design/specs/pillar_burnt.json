@@ -1,0 +1,37 @@
+{
+ "kind": "sprite",
+ "name": "pillar_burnt",
+ "size": [24, 52],
+ "outline": "k",
+ "repeats": true,
+ "footprint": [18, 8],
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [2, 44, 20, 7], "color": "v"},
+    {"type": "rect", "box": [2, 44, 20, 2], "color": "x"},
+    {"type": "rect", "box": [5, 9, 14, 35], "color": "V"},
+    {"type": "rect", "box": [5, 9, 4, 35], "color": "x"},
+    {"type": "rect", "box": [15, 9, 4, 35], "color": "v"},
+    {"type": "line", "points": [[11, 10], [11, 43]], "color": "v"},
+    {"type": "rect", "box": [2, 2, 20, 7], "color": "V"},
+    {"type": "rect", "box": [2, 2, 20, 2], "color": "4"},
+    {"type": "line", "points": [[2, 8], [21, 8]], "color": "m"},
+    {"type": "line", "points": [[5, 22], [9, 25], [8, 29]], "color": "m"}
+   ]
+  },
+  "v": {
+   "at": [0, 0],
+   "shapes": [
+    {
+     "type": "polygon",
+     "points": [[5, 43], [5, 30], [9, 34], [12, 27], [15, 33], [18, 29], [18, 43]],
+     "color": "l"
+    },
+    {"type": "pixels", "points": [[8, 40, "q"], [9, 39, "H"], [12, 36, "q"], [13, 40, "H"], [13, 41, "q"]]}
+   ]
+  }
+ },
+ "family": "pillar"
+}

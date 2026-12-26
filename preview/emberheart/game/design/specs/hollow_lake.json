@@ -1,0 +1,57 @@
+{
+ "kind": "map",
+ "name": "hollow_lake",
+ "tileset": "hollow",
+ "seed": 52,
+ "zones": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TT........................TT",
+  "T..........................T",
+  "T..........................T",
+  "T..........................T",
+  "T..........~~~~............T",
+  "T.........~~~~~~~..........T",
+  "T.........~~~~~~~~.........T",
+  "ppppppp...~~~~~~~..........T",
+  "T.....pp...~~~~.......pppppT",
+  "T......pppp........pppp...pp",
+  "T.........ppppppppp........T",
+  "T..........................T",
+  "T..........................T",
+  "T..........................T",
+  "TT........................TT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "ground": {"snow": 5.0, "snow_plain": 6.0, "snow_blades": 2.0},
+ "blends": {"path": "p", "water": "~"},
+ "accents": {"tiles": {"snow_drift": 3, "snow_specks": 4, "snow_flower": 1}, "cover": 0.25, "patch": 3},
+ "scatter": [
+  {
+   "sprites": {"oak_snow": 4, "oak_wide_snow": 3, "oak_bare_frost": 3},
+   "on": "T",
+   "density": 0.42,
+   "cluster": 0,
+   "gap": 1,
+   "jitter": 4
+  },
+  {
+   "sprites": {"bush_snow": 3, "rock_small": 1},
+   "on": "T",
+   "density": 0.13,
+   "cluster": 0.4,
+   "gap": 0,
+   "jitter": 5
+  },
+  {
+   "sprites": {"rock": 3, "rock_small": 3, "rock_split": 2, "oak_bare_frost": 1},
+   "on": ".",
+   "density": 0.02,
+   "cluster": 0.2,
+   "gap": 2,
+   "margin": 1
+  }
+ ],
+ "place": []
+}

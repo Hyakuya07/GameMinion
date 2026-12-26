@@ -1,0 +1,57 @@
+{
+ "kind": "sprite",
+ "name": "well",
+ "size": [32, 36],
+ "outline": "k",
+ "repeats": false,
+ "parts": {
+  "posts": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [6, 10, 3, 16], "color": "m"},
+    {"type": "rect", "box": [23, 10, 3, 16], "color": "m"},
+    {"type": "rect", "box": [6, 10, 1, 16], "color": "M"},
+    {"type": "rect", "box": [23, 10, 1, 16], "color": "M"}
+   ]
+  },
+  "rope": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "line", "points": [[16, 11], [16, 18]], "color": "n"},
+    {"type": "rect", "box": [14, 18, 5, 4], "color": "M"},
+    {"type": "rect", "box": [14, 18, 5, 1], "color": "c"}
+   ]
+  },
+  "roof": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "polygon", "points": [[8, 3], [23, 3], [29, 11], [2, 11]], "color": "q"},
+    {"type": "line", "points": [[8, 3], [23, 3]], "color": "Q"},
+    {"type": "line", "points": [[5, 7], [26, 7]], "color": "R"},
+    {"type": "line", "points": [[2, 11], [29, 11]], "color": "r"}
+   ]
+  },
+  "ring": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "ellipse", "box": [3, 20, 26, 9], "color": "c"},
+    {"type": "ellipse", "box": [6, 22, 20, 6], "color": "O"},
+    {"type": "ellipse", "box": [7, 23, 18, 3], "color": "o"}
+   ]
+  },
+  "side": {
+   "at": [3, 25],
+   "rows": [
+    "b........................b",
+    "bbb....................bba",
+    "bbabbbb..........bbbbabbba",
+    "bbabbbbabbbbbabbbbabbabaaa",
+    "aaabbbbabbbbbabbbbabbaaaaa",
+    ".aaaaaabbbbbbabbbaaaaaaaa.",
+    "..aabbbaaaaaaaaaaabbaaaa..",
+    ".....aabbbbabbbbaaaaa....."
+   ]
+  }
+ },
+ "footprint": [26, 12]
+}

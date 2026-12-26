@@ -1,0 +1,20 @@
+{
+ "kind": "font",
+ "name": "banner",
+ "from": "pixel",
+ "glyphs": {},
+ "style": {
+  "scale": 2,
+  "fill": [
+   "w",
+   "w",
+   "i",
+   "p"
+  ],
+  "outline": "o",
+  "outline_width": 1,
+  "shadow": "k",
+  "shadow_offset": [0, 1]
+ },
+ "spacing": 1
+}

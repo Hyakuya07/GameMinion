@@ -1,0 +1,46 @@
+{
+ "kind": "sprite",
+ "name": "lantern_dark_lit",
+ "size": [32, 56],
+ "outline": "k",
+ "repeats": false,
+ "footprint": [18, 7],
+ "parts": {
+  "base": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [8, 48, 16, 6], "color": "a"},
+    {"type": "rect", "box": [8, 48, 16, 2], "color": "b"},
+    {"type": "rect", "box": [11, 43, 10, 5], "color": "b"},
+    {"type": "rect", "box": [11, 43, 4, 5], "color": "c"},
+    {"type": "rect", "box": [14, 29, 4, 14], "color": "m"},
+    {"type": "rect", "box": [14, 29, 2, 14], "color": "M"}
+   ]
+  },
+  "cage": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "polygon", "points": [[16, 2], [25, 10], [7, 10]], "color": "y"},
+    {"type": "polygon", "points": [[15, 3], [16, 9], [8, 9]], "color": "Y"},
+    {"type": "rect", "box": [7, 10, 18, 3], "color": "y"},
+    {"type": "rect", "box": [8, 13, 16, 14], "color": "o"},
+    {"type": "rect", "box": [8, 13, 2, 14], "color": "y"},
+    {"type": "rect", "box": [22, 13, 2, 14], "color": "y"},
+    {"type": "rect", "box": [15, 13, 2, 14], "color": "y"},
+    {"type": "rect", "box": [7, 26, 18, 3], "color": "y"},
+    {"type": "line", "points": [[8, 26], [16, 26]], "color": "Y"},
+    {"type": "pixels", "points": [[11, 16, "O"], [12, 15, "O"], [18, 16, "O"], [19, 15, "O"]]}
+   ]
+  },
+  "flame": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [10, 13, 12, 13], "color": "H"},
+    {"type": "rect", "box": [15, 13, 2, 13], "color": "y"},
+    {"type": "polygon", "points": [[16, 14], [21, 21], [19, 25], [13, 25], [11, 21]], "color": "Y"},
+    {"type": "ellipse", "box": [13, 18, 6, 7], "color": "w"}
+   ]
+  }
+ },
+ "family": "lantern_dark"
+}

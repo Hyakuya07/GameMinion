@@ -1,0 +1,57 @@
+{
+ "kind": "effect",
+ "name": "target",
+ "size": [36, 20],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 90,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 10], "radius": 16, "width": 2, "color": "R", "squash": 0.5},
+      {"type": "ring", "center": [18, 10], "radius": 16, "width": 1, "color": "q", "squash": 0.5},
+      {"type": "ellipse", "box": [15, 8, 6, 4], "color": "R"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 90,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 10], "radius": 14, "width": 2, "color": "R", "squash": 0.5},
+      {"type": "ring", "center": [18, 10], "radius": 14, "width": 1, "color": "q", "squash": 0.5},
+      {"type": "ellipse", "box": [15, 8, 6, 4], "color": "q"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 90,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 10], "radius": 12, "width": 2, "color": "R", "squash": 0.5},
+      {"type": "ring", "center": [18, 10], "radius": 12, "width": 1, "color": "q", "squash": 0.5},
+      {"type": "ellipse", "box": [15, 8, 6, 4], "color": "Q"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 90,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 10], "radius": 14, "width": 2, "color": "R", "squash": 0.5},
+      {"type": "ring", "center": [18, 10], "radius": 14, "width": 1, "color": "q", "squash": 0.5},
+      {"type": "ellipse", "box": [15, 8, 6, 4], "color": "q"}
+     ]
+    }
+   }
+  }
+ ]
+}

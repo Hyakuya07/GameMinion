@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://epcey6qntfdr"]
+
+[ext_resource type="PackedScene" uid="uid://cv3qebg8gyemi" path="res://scenes/mobs/slime.tscn" id="1_b43xk"]
+[ext_resource type="Script" uid="uid://i6c6pmws1rpd" path="res://scripts/combat/golem.gd" id="2_0am4a"]
+[ext_resource type="PackedScene" uid="uid://d3435jddidrwt" path="res://scenes/combat/shockwave.tscn" id="3_2lvps"]
+[ext_resource type="PackedScene" uid="uid://bmy0ik725ehwm" path="res://scenes/combat/rock_fall.tscn" id="4_7c7k1"]
+[ext_resource type="PackedScene" uid="uid://bo61fev7vefmp" path="res://scenes/combat/golem_fist.tscn" id="5_onmjd"]
+[ext_resource type="SpriteFrames" uid="uid://cxcxx4eebcahm" path="res://assets/characters/golem.tres" id="6_ddx87"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aolfv"]
+size = Vector2(54, 58)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rawr"]
+size = Vector2(20, 10)
+
+[node name="Golem" unique_id=62764225 instance=ExtResource("1_b43xk")]
+script = ExtResource("2_0am4a")
+shockwave = ExtResource("3_2lvps")
+rock = ExtResource("4_7c7k1")
+title = "BRAM, THE GUARDIAN"
+breather = 0.45
+arena = Rect2(56, 70, 336, 186)
+max_health = 120
+damage = 2
+projectile = ExtResource("5_onmjd")
+
+[node name="Sprite" parent="." index="0" unique_id=108738958]
+sprite_frames = ExtResource("6_ddx87")
+offset = Vector2(0, -42)
+
+[node name="Hurtbox" parent="." index="2" unique_id=444837483]
+position = Vector2(0, -32)
+
+[node name="Shape" parent="Hurtbox" index="0" unique_id=701738952]
+shape = SubResource("RectangleShape2D_aolfv")
+
+[node name="Shape" parent="Bite" parent_id_path=PackedInt32Array(186251392) index="0" unique_id=1458479746]
+shape = SubResource("RectangleShape2D_6rawr")

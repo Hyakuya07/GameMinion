@@ -1,0 +1,20 @@
+{
+ "kind": "sprite",
+ "name": "slot",
+ "size": [20, 20],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 0, 20, 20], "color": "k"},
+    {"type": "rect", "box": [1, 1, 18, 18], "color": "b"},
+    {"type": "rect", "box": [2, 2, 16, 16], "color": "o"},
+    {"type": "line", "points": [[1, 18], [18, 18]], "color": "a"},
+    {"type": "line", "points": [[18, 1], [18, 18]], "color": "a"}
+   ]
+  }
+ }
+}

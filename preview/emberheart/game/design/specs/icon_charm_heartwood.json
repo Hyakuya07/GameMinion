@@ -1,0 +1,25 @@
+{
+ "kind": "sprite",
+ "name": "icon_charm_heartwood",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 3],
+   "rows": [
+    ".MMM..MMM.",
+    "MnnMMMMMMM",
+    "MnMMlMMMMm",
+    "MMMlMlMMMm",
+    "MMMMlMMMMm",
+    ".MMMMMMMm.",
+    "..MMMMMm..",
+    "...MMMm...",
+    "....Mm...."
+   ]
+  },
+  "l": {"at": [9, 1], "rows": ["FF..", ".FG.", "..FF"]}
+ }
+}

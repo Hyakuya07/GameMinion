@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://erw817efdi7p"]
+
+[ext_resource type="Script" uid="uid://bpc2kg0rgya0q" path="res://scripts/preview_ground.gd" id="1_rddeh"]
+[ext_resource type="PackedScene" uid="uid://1pjnrafxumij" path="res://scenes/hero.tscn" id="2_xnjii"]
+
+[node name="HeroPreview" type="Node2D" unique_id=207141417]
+script = ExtResource("1_rddeh")
+
+[node name="Hero" parent="." unique_id=762888576 instance=ExtResource("2_xnjii")]
+position = Vector2(160, 100)

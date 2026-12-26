@@ -1,0 +1,28 @@
+{
+ "kind": "sprite",
+ "name": "icon_spell_fire",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [3, 1],
+   "rows": [
+    "....q.....",
+    "....qq....",
+    "...qqq..q.",
+    ".q.qHqq.q.",
+    ".qqqHHqqq.",
+    ".qHqHHHqq.",
+    "qqHHYHHHqq",
+    "qHHYYYHHqq",
+    "qHHYwYYHqR",
+    "qHYwwwYHqR",
+    ".qHYwwYHR.",
+    "..qHYYHR..",
+    "...qRRR..."
+   ]
+  }
+ }
+}

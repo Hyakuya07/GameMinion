@@ -1,0 +1,28 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_flow",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [1, 2],
+   "rows": [
+    "....p.....",
+    "....pp....",
+    "...ppp....",
+    "..pipp....",
+    "..pippp...",
+    ".pipppp...",
+    ".piippppP.",
+    "pippppppP.",
+    "pippppppPP",
+    "pppppppPPP",
+    ".pppppPPP.",
+    "..PPPPPP.."
+   ]
+  },
+  "b": {"at": [10, 2], "rows": ["..w..", ".www.", "wwwww", "..w..", "..w..", "..w.."]}
+ }
+}

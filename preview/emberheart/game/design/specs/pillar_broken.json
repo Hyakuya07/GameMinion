@@ -1,0 +1,26 @@
+{
+ "kind": "sprite",
+ "name": "pillar_broken",
+ "size": [24, 34],
+ "outline": "k",
+ "repeats": true,
+ "footprint": [18, 8],
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [2, 26, 20, 7], "color": "v"},
+    {"type": "rect", "box": [2, 26, 20, 2], "color": "x"},
+    {
+     "type": "polygon",
+     "points": [[5, 8], [9, 5], [12, 10], [15, 7], [18, 13], [18, 26], [5, 26]],
+     "color": "V"
+    },
+    {"type": "polygon", "points": [[5, 8], [8, 6], [8, 26], [5, 26]], "color": "x"},
+    {"type": "rect", "box": [15, 12, 4, 14], "color": "v"},
+    {"type": "line", "points": [[11, 11], [11, 25]], "color": "v"}
+   ]
+  }
+ },
+ "family": "pillar"
+}

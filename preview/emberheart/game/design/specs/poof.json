@@ -1,0 +1,90 @@
+{
+ "kind": "effect",
+ "name": "poof",
+ "size": [40, 40],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {"ms": 40, "parts": {"fx": {"shapes": [{"type": "ellipse", "box": [11, 12, 18, 16], "color": "w"}]}}},
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [5, 14, 12, 12], "color": "c"},
+      {"type": "ellipse", "box": [23, 14, 12, 12], "color": "c"},
+      {"type": "ellipse", "box": [14, 6, 12, 12], "color": "c"},
+      {"type": "ellipse", "box": [19, 19, 12, 12], "color": "c"},
+      {"type": "ellipse", "box": [8, 19, 12, 12], "color": "c"},
+      {"type": "ellipse", "box": [13, 13, 14, 14], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 15, 8, 8], "color": "c"},
+      {"type": "ellipse", "box": [29, 15, 8, 8], "color": "c"},
+      {"type": "ellipse", "box": [16, 3, 8, 8], "color": "c"},
+      {"type": "ellipse", "box": [25, 23, 8, 8], "color": "c"},
+      {"type": "ellipse", "box": [7, 23, 8, 8], "color": "c"},
+      {
+       "type": "dots",
+       "center": [20, 20],
+       "count": 8,
+       "inner": 4,
+       "outer": 12,
+       "seed": 2,
+       "squash": 1,
+       "size": 2,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "p"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 15, 4, 4], "color": "b"},
+      {"type": "ellipse", "box": [33, 15, 4, 4], "color": "b"},
+      {"type": "ellipse", "box": [18, 2, 4, 4], "color": "b"},
+      {"type": "ellipse", "box": [28, 24, 4, 4], "color": "b"},
+      {"type": "ellipse", "box": [8, 24, 4, 4], "color": "b"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [20, 17],
+       "count": 7,
+       "inner": 12,
+       "outer": 18,
+       "seed": 3,
+       "squash": 1,
+       "size": 1,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "b"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "kind": "map",
+ "name": "village",
+ "tileset": "meadow",
+ "seed": 5,
+ "zones": [
+  "TTTTT.................~~~",
+  "TTTT...................~~",
+  "TT......................~",
+  "T........................",
+  "........ppppp............",
+  "........p...p............",
+  "TT......p...pppp.........",
+  "T.......p......ppppppppp.",
+  "........p.........p......",
+  "ppppppppp.........p......",
+  ".......pp.........p...~~~",
+  "T......p.........pp..~~~~",
+  "TT.....p.........p...~~~~",
+  "TTT....p.........p....~~~",
+  "TTTT...pp........p......."
+ ],
+ "ground": {"grass": 5.0, "grass_plain": 6.0, "grass_blades": 3.0},
+ "blends": {"path": "p", "water": "~"},
+ "accents": {
+  "tiles": {"grass_tuft": 4, "clover": 4, "flowers_white": 2, "flowers_red": 1, "grass_worn": 1},
+  "cover": 0.28,
+  "patch": 4
+ },
+ "scatter": [
+  {
+   "sprites": {"oak": 5, "oak_wide": 3, "oak_young": 2, "oak_apple": 1, "oak_bare": 1},
+   "on": "T",
+   "density": 0.5,
+   "cluster": 0,
+   "gap": 1,
+   "jitter": 4
+  },
+  {
+   "sprites": {"oak": 3, "oak_young": 3, "oak_apple": 2},
+   "on": ".",
+   "density": 0.035,
+   "cluster": 0.8,
+   "gap": 2,
+   "margin": 1
+  },
+  {
+   "sprites": {"bush": 4, "bush_small": 3, "bush_berry": 2, "bush_flower": 1},
+   "on": ".T",
+   "density": 0.05,
+   "cluster": 0.6,
+   "gap": 0,
+   "margin": 0,
+   "jitter": 6
+  },
+  {
+   "sprites": {"rock": 3, "rock_small": 4, "rock_mossy": 2, "rock_split": 1},
+   "on": ".",
+   "density": 0.025,
+   "cluster": 0.5,
+   "gap": 1,
+   "margin": 1
+  }
+ ],
+ "place": [
+  ["cottage", 168, 78],
+  ["cottage", 320, 112],
+  ["well", 228, 86],
+  ["sign", 112, 150],
+  ["fence", 216, 60],
+  ["fence_vine", 232, 60],
+  ["fence", 248, 60],
+  ["fence_broken", 264, 60],
+  ["fence", 280, 60],
+  ["fence_vine", 296, 60]
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "kind": "sprite",
+ "name": "icon_charm_thorn",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "burst", "center": [8, 8], "count": 8, "inner": 4, "outer": 8, "width": 3, "color": "F"},
+    {"type": "ring", "center": [8, 8], "radius": 5, "width": 2, "color": "M"},
+    {"type": "pixels", "points": [[5, 5, "n"], [6, 4, "n"], [4, 6, "n"]]}
+   ]
+  }
+ }
+}

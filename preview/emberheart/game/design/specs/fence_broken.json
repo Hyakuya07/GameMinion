@@ -1,0 +1,30 @@
+{
+ "kind": "sprite",
+ "name": "fence_broken",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": true,
+ "parts": {
+  "rails": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 6, 7, 2], "color": "M"},
+    {"type": "line", "points": [[0, 6], [6, 6]], "color": "n"},
+    {"type": "line", "points": [[9, 12], [15, 9]], "color": "M"},
+    {"type": "rect", "box": [0, 10, 16, 2], "color": "m"}
+   ]
+  },
+  "posts": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [2, 3, 3, 11], "color": "M"},
+    {"type": "rect", "box": [11, 3, 3, 11], "color": "M"},
+    {"type": "rect", "box": [4, 3, 1, 11], "color": "m"},
+    {"type": "rect", "box": [13, 3, 1, 11], "color": "m"},
+    {"type": "pixels", "points": [[2, 3, "n"], [3, 3, "n"], [11, 3, "n"], [12, 3, "n"]]}
+   ]
+  }
+ },
+ "family": "fence",
+ "footprint": [16, 4]
+}

@@ -1,0 +1,9 @@
+{
+ "kind": "sprite",
+ "name": "shadow_big",
+ "size": [56, 18],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {"p": {"at": [0, 0], "shapes": [{"type": "ellipse", "box": [1, 1, 54, 16], "color": "k"}]}}
+}

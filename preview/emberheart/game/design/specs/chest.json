@@ -1,0 +1,28 @@
+{
+ "kind": "sprite",
+ "name": "chest",
+ "size": [24, 20],
+ "outline": "k",
+ "repeats": false,
+ "footprint": [20, 8],
+ "parts": {
+  "b": {
+   "at": [2, 2],
+   "rows": [
+    "..MMMMMMMMMMMMMMMM..",
+    ".MnnnMnnnnnnnnMnnnM.",
+    "MnMMMyMMMMMMMMyMMMMm",
+    "MMMMMyMMMMMMMMyMMMMm",
+    "mMMMMyMMMMMMMMyMMMmm",
+    "kkkkkkkkYYYYkkkkkkkk",
+    "mMMMMyMMYkkYMMyMMMMm",
+    "mMnMMyMMYkkYMMyMMMMm",
+    "mMMMMyMMYYYYMMyMMMMm",
+    "mMMMMyMMMMMMMMyMMMMm",
+    "mMMMMyMMMMMMMMyMMMmm",
+    "mmmmmymmmmmmmmymmmmm",
+    "llllllllllllllllllll"
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "kind": "sprite",
+ "name": "boss_over",
+ "size": [172, 12],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "p": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "polygon", "points": [[0, 6], [4, 1], [8, 6], [4, 11]], "color": "k"},
+    {"type": "polygon", "points": [[163, 6], [167, 1], [171, 6], [167, 11]], "color": "k"},
+    {"type": "polygon", "points": [[1, 6], [4, 2], [7, 6], [4, 10]], "color": "Y"},
+    {"type": "polygon", "points": [[164, 6], [167, 2], [170, 6], [167, 10]], "color": "Y"},
+    {"type": "rect", "box": [3, 5, 3, 3], "color": "q"},
+    {"type": "rect", "box": [166, 5, 3, 3], "color": "q"},
+    {"type": "rect", "box": [86, 4, 1, 4], "color": "k"}
+   ]
+  }
+ }
+}

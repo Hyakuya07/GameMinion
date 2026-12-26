@@ -1,0 +1,96 @@
+{
+ "kind": "effect",
+ "name": "golem_fist",
+ "size": [30, 26],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 70,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[6, 8], [6, 17], [1, 13]], "color": "q"},
+      {"type": "polygon", "points": [[6, 10], [6, 16], [3, 13]], "color": "Y"},
+      {
+       "type": "polygon",
+       "points": [[9, 4], [22, 4], [27, 8], [27, 18], [22, 22], [9, 22], [5, 18], [5, 8]],
+       "color": "k"
+      },
+      {
+       "type": "polygon",
+       "points": [[10, 5], [21, 5], [26, 9], [26, 17], [21, 21], [10, 21], [6, 17], [6, 9]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[10, 5], [21, 5], [25, 9], [20, 16], [9, 17], [6, 14], [6, 9]],
+       "color": "b"
+      },
+      {"type": "polygon", "points": [[10, 6], [19, 6], [17, 8], [9, 9]], "color": "c"},
+      {"type": "line", "points": [[20, 10], [25, 10]], "color": "k"},
+      {"type": "line", "points": [[20, 15], [25, 15]], "color": "k"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 70,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[6, 8], [6, 17], [3, 13]], "color": "q"},
+      {"type": "polygon", "points": [[6, 10], [6, 16], [5, 13]], "color": "Y"},
+      {
+       "type": "polygon",
+       "points": [[9, 4], [22, 4], [27, 8], [27, 18], [22, 22], [9, 22], [5, 18], [5, 8]],
+       "color": "k"
+      },
+      {
+       "type": "polygon",
+       "points": [[10, 5], [21, 5], [26, 9], [26, 17], [21, 21], [10, 21], [6, 17], [6, 9]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[10, 5], [21, 5], [25, 9], [20, 16], [9, 17], [6, 14], [6, 9]],
+       "color": "b"
+      },
+      {"type": "polygon", "points": [[10, 6], [19, 6], [17, 8], [9, 9]], "color": "c"},
+      {"type": "line", "points": [[20, 10], [25, 10]], "color": "k"},
+      {"type": "line", "points": [[20, 15], [25, 15]], "color": "k"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 70,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[6, 8], [6, 17], [2, 13]], "color": "q"},
+      {"type": "polygon", "points": [[6, 10], [6, 16], [4, 13]], "color": "Y"},
+      {
+       "type": "polygon",
+       "points": [[9, 4], [22, 4], [27, 8], [27, 18], [22, 22], [9, 22], [5, 18], [5, 8]],
+       "color": "k"
+      },
+      {
+       "type": "polygon",
+       "points": [[10, 5], [21, 5], [26, 9], [26, 17], [21, 21], [10, 21], [6, 17], [6, 9]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[10, 5], [21, 5], [25, 9], [20, 16], [9, 17], [6, 14], [6, 9]],
+       "color": "b"
+      },
+      {"type": "polygon", "points": [[10, 6], [19, 6], [17, 8], [9, 9]], "color": "c"},
+      {"type": "line", "points": [[20, 10], [25, 10]], "color": "k"},
+      {"type": "line", "points": [[20, 15], [25, 15]], "color": "k"}
+     ]
+    }
+   }
+  }
+ ]
+}

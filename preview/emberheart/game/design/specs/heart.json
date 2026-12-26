@@ -1,0 +1,11 @@
+{
+ "kind": "sprite",
+ "name": "heart",
+ "size": [8, 8],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "h": {"at": [0, 0], "rows": [".kk.kk..", "kqqkqqk.", "kqQqqRk.", "kqqqqRk.", ".kqqRk..", "..kRk...", "...k...."]}
+ }
+}

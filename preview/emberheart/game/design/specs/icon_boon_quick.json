@@ -1,0 +1,30 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_quick",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 2],
+   "rows": [
+    ".........bcw",
+    "........bcwb",
+    ".......bcwb.",
+    "......bcwb..",
+    ".....bcwb...",
+    "n...bcwb....",
+    "nn.bcwb.....",
+    ".nncwb......",
+    "..nnb.......",
+    ".MMnn.......",
+    "MM..nn......",
+    "M..........."
+   ]
+  },
+  "z": {"at": [1, 2], "rows": ["TTTTT.", "......", ".TTT..", "......", "TT...."]},
+  "y": {"at": [9, 10], "rows": ["..TTT", "TTTT."]}
+ },
+ "family": "icon_boon"
+}

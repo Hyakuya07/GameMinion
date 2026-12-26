@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://1pjnrafxumij"]
+
+[ext_resource type="Script" uid="uid://b4dro5jt0gnxo" path="res://scripts/player.gd" id="1_yvbpl"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/hero.tres" id="2_06baw"]
+[ext_resource type="Script" path="res://scripts/combat/hurtbox.gd" id="hurt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mv13s"]
+size = Vector2(10, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
+size = Vector2(30, 26)
+
+[sub_resource type="RectangleShape2D" id="hurt_shape"]
+size = Vector2(12, 18)
+
+[node name="Hero" type="CharacterBody2D" unique_id=762888576]
+collision_layer = 2
+motion_mode = 1
+script = ExtResource("1_yvbpl")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=778535355]
+sprite_frames = ExtResource("2_06baw")
+animation = &"idle_down"
+offset = Vector2(0, -13)
+
+[node name="Feet" type="CollisionShape2D" parent="." unique_id=323289279]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_mv13s")
+
+[node name="Hitbox" type="Area2D" parent="."]
+position = Vector2(0, 9)
+collision_layer = 0
+collision_mask = 4
+
+[node name="Shape" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("RectangleShape2D_hitbox")
+
+[node name="Hurtbox" type="Area2D" parent="."]
+position = Vector2(0, -10)
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("hurt")
+
+[node name="Shape" type="CollisionShape2D" parent="Hurtbox"]
+shape = SubResource("hurt_shape")

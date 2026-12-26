@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dpgdf2aobbxu"]
+
+[ext_resource type="SpriteFrames" uid="uid://mquflx2i8u1y" path="res://assets/characters/spitter.tres" id="art"]
+[ext_resource type="Script" uid="uid://bnk2fl0r1vqxd" path="res://scripts/combat/hurtbox.gd" id="hurt"]
+[ext_resource type="Script" uid="uid://cc7wqmiojjytn" path="res://scripts/combat/mob.gd" id="mob"]
+[ext_resource type="PackedScene" path="res://scenes/combat/spit.tscn" id="shot"]
+
+[sub_resource type="RectangleShape2D" id="body"]
+size = Vector2(18, 8)
+
+[sub_resource type="RectangleShape2D" id="hurt"]
+size = Vector2(24, 16)
+
+[sub_resource type="RectangleShape2D" id="bite"]
+size = Vector2(26, 16)
+
+[node name="Spitter" type="CharacterBody2D" unique_id=1855392964]
+collision_layer = 2
+motion_mode = 1
+script = ExtResource("mob")
+attack = 1
+max_health = 2
+speed = 32.0
+notice_range = 130.0
+strike_range = 115.0
+keep_away = 65.0
+rest_between_attacks = 1.4
+projectile = ExtResource("shot")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1710268334]
+sprite_frames = ExtResource("art")
+animation = &"idle_left"
+offset = Vector2(0, -16)
+
+[node name="Body" type="CollisionShape2D" parent="." unique_id=622827610]
+position = Vector2(0, -4)
+shape = SubResource("body")
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=1402202287]
+position = Vector2(0, -8)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("hurt")
+
+[node name="Shape" type="CollisionShape2D" parent="Hurtbox" unique_id=1036785441]
+shape = SubResource("hurt")
+
+[node name="Bite" type="Area2D" parent="." unique_id=1091237750]
+position = Vector2(0, -7)
+collision_layer = 0
+collision_mask = 8
+
+[node name="Shape" type="CollisionShape2D" parent="Bite" unique_id=521599489]
+shape = SubResource("bite")

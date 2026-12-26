@@ -1,0 +1,85 @@
+{
+ "kind": "effect",
+ "name": "arrow_on",
+ "size": [20, 16],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 130,
+   "parts": {
+    "a": {
+     "at": [1, 2],
+     "rows": [
+      "......kk....",
+      "......kYk...",
+      "kkkkkkkYYk..",
+      "kYYYYYYYYYk.",
+      "kYYYYYYYYYYk",
+      "kyyyyyyyyyk.",
+      "kkkkkkkyyk..",
+      "......kyk...",
+      "......kk...."
+     ]
+    }
+   }
+  },
+  {
+   "ms": 130,
+   "parts": {
+    "a": {
+     "at": [3, 2],
+     "rows": [
+      "......kk....",
+      "......kYk...",
+      "kkkkkkkYYk..",
+      "kYYYYYYYYYk.",
+      "kYYYYYYYYYYk",
+      "kyyyyyyyyyk.",
+      "kkkkkkkyyk..",
+      "......kyk...",
+      "......kk...."
+     ]
+    }
+   }
+  },
+  {
+   "ms": 130,
+   "parts": {
+    "a": {
+     "at": [5, 2],
+     "rows": [
+      "......kk....",
+      "......kYk...",
+      "kkkkkkkYYk..",
+      "kYYYYYYYYYk.",
+      "kYYYYYYYYYYk",
+      "kyyyyyyyyyk.",
+      "kkkkkkkyyk..",
+      "......kyk...",
+      "......kk...."
+     ]
+    }
+   }
+  },
+  {
+   "ms": 130,
+   "parts": {
+    "a": {
+     "at": [3, 2],
+     "rows": [
+      "......kk....",
+      "......kYk...",
+      "kkkkkkkYYk..",
+      "kYYYYYYYYYk.",
+      "kYYYYYYYYYYk",
+      "kyyyyyyyyyk.",
+      "kkkkkkkyyk..",
+      "......kyk...",
+      "......kk...."
+     ]
+    }
+   }
+  }
+ ]
+}

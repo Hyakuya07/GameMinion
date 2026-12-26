@@ -1,0 +1,26 @@
+{
+ "kind": "sprite",
+ "name": "icon_spell_ward",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [3, 2],
+   "rows": [
+    "PPPPPPPPPP",
+    "PpppwwpppP",
+    "PppwwppppP",
+    "PpppppppPP",
+    "PppppppPPP",
+    "PppppppPPP",
+    ".PppppPPP.",
+    ".PppppPPP.",
+    "..PppPPP..",
+    "...PPPP...",
+    "....PP...."
+   ]
+  }
+ }
+}

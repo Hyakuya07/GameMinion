@@ -1,0 +1,57 @@
+{
+ "kind": "effect",
+ "name": "dust",
+ "size": [32, 20],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {"ms": 50, "parts": {"fx": {"shapes": [{"type": "ellipse", "box": [11, 11, 10, 6], "color": "x"}]}}},
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [6, 10, 8, 6], "color": "x"},
+      {"type": "ellipse", "box": [17, 11, 8, 6], "color": "x"},
+      {"type": "ellipse", "box": [12, 8, 8, 6], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [4, 10, 6, 4], "color": "x"},
+      {"type": "ellipse", "box": [21, 10, 6, 4], "color": "x"},
+      {"type": "ellipse", "box": [13, 6, 6, 4], "color": "x"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [16, 10],
+       "count": 7,
+       "inner": 6,
+       "outer": 12,
+       "seed": 2,
+       "squash": 0.5,
+       "size": 1,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "V"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

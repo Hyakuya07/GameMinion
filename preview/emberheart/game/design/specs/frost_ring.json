@@ -1,0 +1,122 @@
+{
+ "kind": "effect",
+ "name": "frost_ring",
+ "size": [128, 68],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {"ms": 40, "parts": {"fx": {"shapes": [{"type": "ellipse", "box": [50, 26, 28, 16], "color": "w"}]}}},
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [34, 18, 60, 32], "color": "p"},
+      {"type": "ellipse", "box": [42, 22, 44, 24], "color": "i"},
+      {
+       "type": "burst",
+       "center": [64, 34],
+       "count": 14,
+       "inner": 10,
+       "outer": 44,
+       "width": 6,
+       "seed": 3,
+       "color": "w",
+       "jitter": 0.3,
+       "squash": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [64, 34], "radius": 48, "width": 9, "color": "p", "squash": 0.55},
+      {"type": "ring", "center": [64, 34], "radius": 50, "width": 4, "color": "i", "squash": 0.55},
+      {
+       "type": "burst",
+       "center": [64, 34],
+       "count": 18,
+       "inner": 34,
+       "outer": 60,
+       "width": 6,
+       "seed": 5,
+       "color": "w",
+       "jitter": 0.3,
+       "squash": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 70,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [64, 34], "radius": 55, "width": 5, "color": "i", "squash": 0.55},
+      {"type": "ring", "center": [64, 34], "radius": 56, "width": 2, "color": "w", "squash": 0.55},
+      {
+       "type": "dots",
+       "center": [64, 34],
+       "count": 16,
+       "inner": 30,
+       "outer": 50,
+       "jitter": 0.4,
+       "seed": 6,
+       "color": "i",
+       "size": 2,
+       "squash": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 70,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [64, 34], "radius": 57, "width": 2, "color": "p", "squash": 0.55},
+      {
+       "type": "dots",
+       "center": [64, 34],
+       "count": 20,
+       "inner": 30,
+       "outer": 58,
+       "jitter": 0.4,
+       "seed": 7,
+       "color": "i",
+       "size": 2,
+       "squash": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 80,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [64, 34],
+       "count": 18,
+       "inner": 34,
+       "outer": 60,
+       "jitter": 0.4,
+       "seed": 8,
+       "color": "p",
+       "size": 1,
+       "squash": 0.55
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

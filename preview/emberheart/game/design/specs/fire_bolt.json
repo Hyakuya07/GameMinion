@@ -1,0 +1,65 @@
+{
+ "kind": "effect",
+ "name": "fire_bolt",
+ "size": [24, 16],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[16, 3], [21, 8], [16, 12], [3, 8]], "color": "R"},
+      {"type": "polygon", "points": [[16, 4], [20, 8], [16, 11], [7, 8]], "color": "q"},
+      {"type": "ellipse", "box": [12, 5, 8, 6], "color": "H"},
+      {"type": "ellipse", "box": [15, 6, 4, 4], "color": "Y"},
+      {"type": "pixels", "points": [[2, 8, "Q"], [17, 7, "w"]]}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[16, 3], [21, 8], [16, 12], [5, 6]], "color": "R"},
+      {"type": "polygon", "points": [[16, 4], [20, 8], [16, 11], [9, 6]], "color": "q"},
+      {"type": "ellipse", "box": [12, 5, 8, 6], "color": "H"},
+      {"type": "ellipse", "box": [15, 6, 4, 4], "color": "Y"},
+      {"type": "pixels", "points": [[4, 10, "Q"], [17, 7, "w"]]}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[16, 3], [21, 8], [16, 12], [2, 9]], "color": "R"},
+      {"type": "polygon", "points": [[16, 4], [20, 8], [16, 11], [6, 9]], "color": "q"},
+      {"type": "ellipse", "box": [12, 5, 8, 6], "color": "H"},
+      {"type": "ellipse", "box": [15, 6, 4, 4], "color": "Y"},
+      {"type": "pixels", "points": [[1, 7, "Q"], [17, 7, "w"]]}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "polygon", "points": [[16, 3], [21, 8], [16, 12], [5, 10]], "color": "R"},
+      {"type": "polygon", "points": [[16, 4], [20, 8], [16, 11], [9, 10]], "color": "q"},
+      {"type": "ellipse", "box": [12, 5, 8, 6], "color": "H"},
+      {"type": "ellipse", "box": [15, 6, 4, 4], "color": "Y"},
+      {"type": "pixels", "points": [[4, 6, "Q"], [17, 7, "w"]]}
+     ]
+    }
+   }
+  }
+ ]
+}

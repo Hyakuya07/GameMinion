@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://1aeavwogknuo"
+path="res://.godot/imported/title_gold.fnt-ab89404bc054cac24ea5655403bb583f.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/title_gold.fnt"
+dest_files=["res://.godot/imported/title_gold.fnt-ab89404bc054cac24ea5655403bb583f.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

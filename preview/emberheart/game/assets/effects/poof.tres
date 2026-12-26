@@ -1,0 +1,46 @@
+[gd_resource type="SpriteFrames" load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/effects/poof.png" id="sheet"]
+
+[sub_resource type="AtlasTexture" id="default__0"]
+atlas = ExtResource("sheet")
+region = Rect2(0, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="default__1"]
+atlas = ExtResource("sheet")
+region = Rect2(40, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="default__2"]
+atlas = ExtResource("sheet")
+region = Rect2(80, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="default__3"]
+atlas = ExtResource("sheet")
+region = Rect2(120, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="default__4"]
+atlas = ExtResource("sheet")
+region = Rect2(160, 0, 40, 40)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 0.4,
+"texture": SubResource("default__0")
+}, {
+"duration": 0.5,
+"texture": SubResource("default__1")
+}, {
+"duration": 0.6,
+"texture": SubResource("default__2")
+}, {
+"duration": 0.6,
+"texture": SubResource("default__3")
+}, {
+"duration": 0.6,
+"texture": SubResource("default__4")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]

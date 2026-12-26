@@ -1,0 +1,23 @@
+{
+ "kind": "sprite",
+ "name": "bush_small",
+ "size": [14, 12],
+ "outline": "g",
+ "repeats": true,
+ "parts": {
+  "b": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "ellipse", "box": [1, 2, 8, 8], "color": "g"},
+    {"type": "ellipse", "box": [5, 3, 8, 8], "color": "g"},
+    {"type": "ellipse", "box": [1, 2, 7, 6], "color": "f"},
+    {"type": "ellipse", "box": [2, 3, 5, 5], "color": "F"},
+    {"type": "pixels", "points": [[2, 3, "G"], [3, 3, "G"], [2, 4, "G"], [5, 2, "G"], [6, 5, "G"]]},
+    {"type": "ellipse", "box": [5, 3, 7, 6], "color": "f"},
+    {"type": "ellipse", "box": [6, 4, 5, 5], "color": "F"},
+    {"type": "pixels", "points": [[6, 4, "G"], [7, 4, "G"], [6, 5, "G"], [9, 3, "G"], [10, 6, "G"]]}
+   ]
+  }
+ },
+ "family": "bush"
+}

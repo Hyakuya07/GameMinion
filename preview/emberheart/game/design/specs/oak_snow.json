@@ -1,0 +1,56 @@
+{
+ "kind": "sprite",
+ "name": "oak_snow",
+ "size": [40, 42],
+ "outline": {"default": "k", "g": "g", "f": "g", "F": "g", "G": "g"},
+ "repeats": true,
+ "parts": {
+  "trunk": {
+   "at": [15, 29],
+   "rows": [
+    "..lmMMml..",
+    "..lmMMml..",
+    "..lmMnml..",
+    "..lmMMml..",
+    ".lmmMMmml.",
+    "lmmMlMmmll"
+   ]
+  },
+  "canopy": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "ellipse", "box": [5, 12, 16, 16], "color": "g"},
+    {"type": "ellipse", "box": [19, 12, 16, 16], "color": "g"},
+    {"type": "ellipse", "box": [12, 15, 16, 16], "color": "g"},
+    {"type": "ellipse", "box": [4, 4, 16, 16], "color": "g"},
+    {"type": "ellipse", "box": [20, 4, 16, 16], "color": "g"},
+    {"type": "ellipse", "box": [13, 1, 14, 14], "color": "g"},
+    {"type": "ellipse", "box": [12, 7, 16, 16], "color": "g"},
+    {"type": "ellipse", "box": [13, 1, 13, 12], "color": "f"},
+    {"type": "ellipse", "box": [14, 2, 10, 9], "color": "F"},
+    {"type": "pixels", "points": [[16, 4, "G"], [17, 4, "G"], [16, 5, "G"], [19, 3, "G"], [20, 6, "G"]]},
+    {"type": "ellipse", "box": [4, 4, 15, 14], "color": "f"},
+    {"type": "ellipse", "box": [5, 5, 11, 10], "color": "F"},
+    {"type": "pixels", "points": [[7, 7, "G"], [8, 7, "G"], [7, 8, "G"], [10, 6, "G"], [11, 9, "G"]]},
+    {"type": "ellipse", "box": [20, 4, 15, 14], "color": "f"},
+    {"type": "ellipse", "box": [21, 5, 11, 10], "color": "F"},
+    {"type": "pixels", "points": [[23, 7, "G"], [24, 7, "G"], [23, 8, "G"], [26, 6, "G"], [27, 9, "G"]]},
+    {"type": "ellipse", "box": [12, 7, 15, 14], "color": "f"},
+    {"type": "ellipse", "box": [13, 8, 11, 10], "color": "F"},
+    {"type": "pixels", "points": [[15, 10, "G"], [16, 10, "G"], [15, 11, "G"], [18, 9, "G"], [19, 12, "G"]]},
+    {"type": "ellipse", "box": [5, 12, 15, 14], "color": "f"},
+    {"type": "ellipse", "box": [6, 13, 11, 10], "color": "F"},
+    {"type": "pixels", "points": [[8, 15, "G"], [9, 15, "G"], [8, 16, "G"], [11, 14, "G"], [12, 17, "G"]]},
+    {"type": "ellipse", "box": [19, 12, 15, 14], "color": "f"},
+    {"type": "ellipse", "box": [20, 13, 11, 10], "color": "F"},
+    {"type": "pixels", "points": [[22, 15, "G"], [23, 15, "G"], [22, 16, "G"], [25, 14, "G"], [26, 17, "G"]]},
+    {"type": "ellipse", "box": [12, 15, 15, 14], "color": "f"},
+    {"type": "ellipse", "box": [13, 16, 11, 10], "color": "F"},
+    {"type": "pixels", "points": [[15, 18, "G"], [16, 18, "G"], [15, 19, "G"], [18, 17, "G"], [19, 20, "G"]]}
+   ]
+  }
+ },
+ "family": "oak",
+ "footprint": [12, 6],
+ "recolor": {"g": "t", "f": "u", "F": "c", "G": "w"}
+}

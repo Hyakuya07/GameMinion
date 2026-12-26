@@ -1,0 +1,30 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_bulwark",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "r": {
+   "at": [0, 0],
+   "shapes": [{"type": "burst", "center": [8, 7], "count": 8, "inner": 3, "outer": 8, "width": 4, "color": "Y"}]
+  },
+  "a": {
+   "at": [3, 2],
+   "rows": [
+    "PPPPPPPPPP",
+    "PpppwwpppP",
+    "PppwwppppP",
+    "PpppppppPP",
+    "PppppppPPP",
+    "PppppppPPP",
+    ".PppppPPP.",
+    ".PppppPPP.",
+    "..PppPPP..",
+    "...PPPP...",
+    "....PP...."
+   ]
+  }
+ }
+}

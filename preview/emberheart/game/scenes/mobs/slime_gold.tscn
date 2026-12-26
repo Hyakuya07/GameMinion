@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cmkgk51o1y021"]
+
+[ext_resource type="PackedScene" uid="uid://cv3qebg8gyemi" path="res://scenes/mobs/slime.tscn" id="1_vajsi"]
+[ext_resource type="SpriteFrames" uid="uid://dohyr45kvqsxw" path="res://assets/characters/slime_gold.tres" id="2_vshjk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e1f8n"]
+size = Vector2(24, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b686v"]
+size = Vector2(26, 16)
+
+[node name="SlimeGold" unique_id=62764225 instance=ExtResource("1_vajsi")]
+max_health = 5
+speed = 42.0
+strike_range = 54.0
+lunge_speed = 215.0
+strikes_in_a_row = 2
+
+[node name="Sprite" parent="." index="0" unique_id=108738958]
+sprite_frames = ExtResource("2_vshjk")
+offset = Vector2(0, -16)
+
+[node name="Shape" parent="Hurtbox" parent_id_path=PackedInt32Array(444837483) index="0" unique_id=701738952]
+shape = SubResource("RectangleShape2D_e1f8n")
+
+[node name="Shape" parent="Bite" parent_id_path=PackedInt32Array(186251392) index="0" unique_id=1458479746]
+shape = SubResource("RectangleShape2D_b686v")

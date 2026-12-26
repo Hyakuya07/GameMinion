@@ -1,0 +1,57 @@
+{
+ "kind": "effect",
+ "name": "spit",
+ "size": [16, 16],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 80,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 3, 10, 10], "color": "r"},
+      {"type": "ellipse", "box": [4, 4, 8, 8], "color": "R"},
+      {"type": "ellipse", "box": [5, 5, 4, 4], "color": "Q"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 80,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 4, 10, 8], "color": "r"},
+      {"type": "ellipse", "box": [4, 5, 8, 6], "color": "R"},
+      {"type": "ellipse", "box": [5, 5, 4, 4], "color": "Q"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 80,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 3, 10, 10], "color": "r"},
+      {"type": "ellipse", "box": [4, 4, 8, 8], "color": "R"},
+      {"type": "ellipse", "box": [5, 5, 4, 4], "color": "Q"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 80,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [3, 2, 10, 12], "color": "r"},
+      {"type": "ellipse", "box": [4, 3, 8, 10], "color": "R"},
+      {"type": "ellipse", "box": [5, 5, 4, 4], "color": "Q"}
+     ]
+    }
+   }
+  }
+ ]
+}

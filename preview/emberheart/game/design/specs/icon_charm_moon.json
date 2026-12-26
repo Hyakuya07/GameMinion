@@ -1,0 +1,26 @@
+{
+ "kind": "sprite",
+ "name": "icon_charm_moon",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [3, 2],
+   "rows": [
+    "...cccc...",
+    ".cwwcc....",
+    "cwwc......",
+    "cwc.......",
+    "cwc.......",
+    "cwc......c",
+    "cwwc....cc",
+    "ccwwccccc.",
+    ".ccccccc..",
+    "...ccc...."
+   ]
+  },
+  "s": {"at": [10, 3], "rows": [".p.", "pwp", ".p."]}
+ }
+}

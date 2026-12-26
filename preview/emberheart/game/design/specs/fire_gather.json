@@ -1,0 +1,113 @@
+{
+ "kind": "effect",
+ "name": "fire_gather",
+ "size": [32, 32],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 45,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [16, 16], "radius": 13, "width": 1, "color": "Q", "squash": 1},
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 13,
+       "outer": 16,
+       "seed": 1,
+       "squash": 1,
+       "size": 2,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "Y"
+      },
+      {"type": "ellipse", "box": [15, 15, 2, 2], "color": "q"},
+      {"type": "ellipse", "box": [15, 15, 2, 2], "color": "Y"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 45,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [16, 16], "radius": 9, "width": 1, "color": "Q", "squash": 1},
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 9,
+       "outer": 12,
+       "seed": 2,
+       "squash": 1,
+       "size": 2,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "Y"
+      },
+      {"type": "ellipse", "box": [14, 14, 4, 4], "color": "q"},
+      {"type": "ellipse", "box": [15, 15, 2, 2], "color": "Y"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 45,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [16, 16], "radius": 6, "width": 1, "color": "Q", "squash": 1},
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 6,
+       "outer": 9,
+       "seed": 3,
+       "squash": 1,
+       "size": 2,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "Y"
+      },
+      {"type": "ellipse", "box": [13, 13, 6, 6], "color": "q"},
+      {"type": "ellipse", "box": [14, 14, 4, 4], "color": "Y"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 45,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [16, 16], "radius": 3, "width": 1, "color": "Q", "squash": 1},
+      {
+       "type": "dots",
+       "center": [16, 16],
+       "count": 8,
+       "inner": 3,
+       "outer": 6,
+       "seed": 4,
+       "squash": 1,
+       "size": 2,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "Y"
+      },
+      {"type": "ellipse", "box": [12, 12, 8, 8], "color": "q"},
+      {"type": "ellipse", "box": [13, 13, 6, 6], "color": "Y"}
+     ]
+    }
+   }
+  }
+ ]
+}

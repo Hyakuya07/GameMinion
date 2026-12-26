@@ -1,0 +1,75 @@
+{
+ "kind": "effect",
+ "name": "ward_break",
+ "size": [56, 56],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {"ms": 40, "parts": {"fx": {"shapes": [{"type": "ellipse", "box": [13, 13, 30, 30], "color": "w"}]}}},
+  {
+   "ms": 50,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [28, 28], "radius": 20, "width": 5, "color": "i", "squash": 1},
+      {
+       "type": "burst",
+       "center": [28, 28],
+       "count": 10,
+       "inner": 12,
+       "outer": 27,
+       "width": 5,
+       "seed": 3,
+       "color": "p",
+       "jitter": 0.3,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [28, 28], "radius": 24, "width": 2, "color": "p", "squash": 1},
+      {
+       "type": "dots",
+       "center": [28, 28],
+       "count": 12,
+       "inner": 16,
+       "outer": 26,
+       "jitter": 0.4,
+       "seed": 2,
+       "color": "w",
+       "size": 2,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 70,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [28, 28],
+       "count": 14,
+       "inner": 20,
+       "outer": 27,
+       "jitter": 0.4,
+       "seed": 4,
+       "color": "P",
+       "size": 1,
+       "squash": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

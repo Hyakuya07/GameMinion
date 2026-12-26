@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cit347thl64jp"]
+
+[ext_resource type="PackedScene" uid="uid://dpgdf2aobbxu" path="res://scenes/mobs/spitter.tscn" id="1_ikpes"]
+[ext_resource type="SpriteFrames" uid="uid://c1h8ekihkutvb" path="res://assets/characters/spitter_frost.tres" id="2_8w3pq"]
+
+[node name="SpitterFrost" unique_id=1855392964 instance=ExtResource("1_ikpes")]
+max_health = 4
+speed = 36.0
+shots = 3
+shot_spread_degrees = 44.0
+
+[node name="Sprite" parent="." index="0" unique_id=1710268334]
+sprite_frames = ExtResource("2_8w3pq")

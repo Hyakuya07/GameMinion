@@ -1,0 +1,10 @@
+{
+ "kind": "sprite",
+ "name": "rock_small",
+ "size": [14, 12],
+ "outline": "k",
+ "repeats": true,
+ "parts": {"r": {"at": [2, 2], "rows": ["...bcb...", ".bbccbba.", ".bcccbbaa", "bbbbbbaao", "abbbaaaoo", ".aaoooo.."]}},
+ "family": "rock",
+ "footprint": [10, 5]
+}

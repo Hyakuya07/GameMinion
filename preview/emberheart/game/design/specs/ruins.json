@@ -1,0 +1,151 @@
+{
+ "kind": "tileset",
+ "name": "ruins",
+ "size": 16,
+ "tiles": {
+  "slab": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "v"}]},
+    "g": {
+     "at": [0, 0],
+     "shapes": [
+      {"type": "line", "points": [[0, 15], [15, 15]], "color": "m"},
+      {"type": "line", "points": [[15, 0], [15, 15]], "color": "m"},
+      {"type": "line", "points": [[0, 0], [14, 0]], "color": "V"}
+     ]
+    }
+   }
+  },
+  "slab_half": {
+   "from": "slab",
+   "parts": {
+    "h": {
+     "at": [0, 0],
+     "shapes": [
+      {"type": "line", "points": [[7, 1], [7, 14]], "color": "m"},
+      {"type": "pixels", "points": [[3, 9, "m"], [12, 5, "V"]]}
+     ]
+    }
+   }
+  },
+  "slab_low": {
+   "from": "slab",
+   "parts": {
+    "h": {
+     "at": [0, 0],
+     "shapes": [
+      {"type": "line", "points": [[0, 7], [14, 7]], "color": "m"},
+      {"type": "line", "points": [[9, 8], [9, 14]], "color": "m"},
+      {"type": "pixels", "points": [[4, 3, "V"], [5, 3, "V"]]}
+     ]
+    }
+   }
+  },
+  "slab_crack": {
+   "from": "slab",
+   "parts": {
+    "h": {
+     "at": [0, 0],
+     "shapes": [
+      {"type": "line", "points": [[3, 1], [6, 5], [5, 9], [9, 14]], "color": "m"},
+      {"type": "line", "points": [[6, 5], [11, 7]], "color": "m"}
+     ]
+    }
+   }
+  },
+  "slab_moss": {
+   "from": "slab",
+   "parts": {
+    "h": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [
+        [0, 14, "d"],
+        [1, 15, "d"],
+        [2, 15, "e"],
+        [3, 15, "d"],
+        [4, 14, "d"],
+        [14, 3, "d"],
+        [15, 4, "e"],
+        [15, 5, "d"],
+        [14, 6, "d"],
+        [13, 15, "d"],
+        [12, 15, "e"]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "slab_ember": {
+   "from": "slab_crack",
+   "parts": {
+    "e": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [[4, 2, "q"], [5, 4, "H"], [6, 5, "Y"], [5, 7, "H"], [5, 9, "q"], [7, 11, "q"], [8, 6, "q"]]
+      }
+     ]
+    }
+   }
+  },
+  "turf": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "d"}]},
+    "m": {
+     "at": [0, 0],
+     "shapes": [{"type": "pixels", "points": [[3, 4, "e"], [4, 5, "e"], [11, 11, "f"], [12, 10, "f"]]}]
+    }
+   }
+  },
+  "turf_blades": {
+   "from": "turf",
+   "parts": {
+    "n": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "pixels",
+       "points": [[8, 3, "E"], [10, 3, "E"], [9, 4, "e"], [4, 10, "E"], [6, 10, "E"], [5, 11, "e"]]
+      }
+     ]
+    }
+   }
+  },
+  "water": {
+   "parts": {
+    "base": {"at": [0, 0], "shapes": [{"type": "rect", "box": [0, 0, 16, 16], "color": "l"}]},
+    "m": {
+     "at": [0, 0],
+     "shapes": [{"type": "pixels", "points": [[4, 4, "k"], [5, 4, "k"], [11, 10, "k"], [12, 10, "k"]]}]
+    }
+   }
+  },
+  "water_glint": {
+   "from": "water",
+   "parts": {"n": {"at": [0, 0], "shapes": [{"type": "pixels", "points": [[7, 7, "R"], [8, 8, "q"], [9, 7, "R"]]}]}}
+  }
+ },
+ "blends": {
+  "path": {"fill": ["turf", "turf_blades"], "edge": ["f"], "rim": "m", "wobble": 1.8},
+  "water": {"fill": ["water", "water_glint"], "edge": ["m"], "top_edge": ["V", "v", "m", "l"], "rim": "m", "wobble": 1}
+ },
+ "solid": [
+  "water",
+  "water_glint",
+  "water_3",
+  "water_5",
+  "water_6",
+  "water_7",
+  "water_9",
+  "water_10",
+  "water_11",
+  "water_12",
+  "water_13",
+  "water_14"
+ ]
+}

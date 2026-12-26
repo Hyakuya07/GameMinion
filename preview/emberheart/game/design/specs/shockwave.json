@@ -1,0 +1,217 @@
+{
+ "kind": "effect",
+ "name": "shockwave",
+ "size": [142, 74],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 9, "width": 3, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 8, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 10,
+       "inner": 1,
+       "outer": 5,
+       "seed": 1,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      },
+      {
+       "type": "burst",
+       "center": [70, 36],
+       "count": 9,
+       "inner": 2,
+       "outer": 16,
+       "seed": 4,
+       "squash": 0.6,
+       "width": 5,
+       "jitter": 0.3,
+       "color": "w"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 17, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 16, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 13,
+       "inner": 7,
+       "outer": 13,
+       "seed": 2,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      },
+      {
+       "type": "burst",
+       "center": [70, 36],
+       "count": 9,
+       "inner": 2,
+       "outer": 24,
+       "seed": 4,
+       "squash": 0.6,
+       "width": 5,
+       "jitter": 0.3,
+       "color": "w"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 25, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 24, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 16,
+       "inner": 15,
+       "outer": 21,
+       "seed": 3,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 33, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 32, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 19,
+       "inner": 23,
+       "outer": 29,
+       "seed": 4,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 41, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 40, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 22,
+       "inner": 31,
+       "outer": 37,
+       "seed": 5,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 49, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 48, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 25,
+       "inner": 39,
+       "outer": 45,
+       "seed": 6,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 57, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 56, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 28,
+       "inner": 47,
+       "outer": 53,
+       "seed": 7,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 60,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [70, 36], "radius": 65, "width": 5, "color": "q", "squash": 0.5},
+      {"type": "ring", "center": [70, 36], "radius": 64, "width": 3, "color": "w", "squash": 0.5},
+      {
+       "type": "dots",
+       "center": [70, 34],
+       "count": 31,
+       "inner": 55,
+       "outer": 61,
+       "seed": 8,
+       "squash": 0.5,
+       "size": 2,
+       "jitter": 0.3,
+       "color": "x"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

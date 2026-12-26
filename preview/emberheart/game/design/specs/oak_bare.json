@@ -1,0 +1,38 @@
+{
+ "kind": "sprite",
+ "name": "oak_bare",
+ "size": [40, 42],
+ "outline": "k",
+ "repeats": true,
+ "parts": {
+  "trunk": {
+   "at": [15, 29],
+   "rows": [
+    "..lmMMml..",
+    "..lmMMml..",
+    "..lmMnml..",
+    "..lmMMml..",
+    ".lmmMMmml.",
+    "lmmMlMmmll"
+   ]
+  },
+  "canopy": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "line", "points": [[20, 30], [20, 12]], "color": "m"},
+    {"type": "line", "points": [[19, 30], [19, 12]], "color": "M"},
+    {"type": "line", "points": [[21, 30], [21, 14]], "color": "l"},
+    {"type": "line", "points": [[20, 22], [9, 12]], "color": "m"},
+    {"type": "line", "points": [[20, 23], [9, 13]], "color": "m"},
+    {"type": "line", "points": [[20, 19], [31, 9]], "color": "m"},
+    {"type": "line", "points": [[20, 20], [31, 10]], "color": "m"},
+    {"type": "line", "points": [[19, 14], [14, 4]], "color": "m"},
+    {"type": "line", "points": [[20, 13], [25, 4]], "color": "m"},
+    {"type": "line", "points": [[13, 16], [5, 17]], "color": "m"},
+    {"type": "line", "points": [[26, 14], [34, 15]], "color": "m"}
+   ]
+  }
+ },
+ "family": "oak",
+ "footprint": [10, 5]
+}

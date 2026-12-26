@@ -1,0 +1,93 @@
+{
+ "kind": "effect",
+ "name": "ember",
+ "size": [24, 28],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 110,
+   "parts": {
+    "glow": {"shapes": [{"type": "ring", "center": [12, 14], "radius": 9, "width": 1, "color": "y", "squash": 1}]},
+    "f": {
+     "at": [8, 8],
+     "rows": [
+      "...q...",
+      "..qq...",
+      "..qHq.q",
+      ".qHHqqq",
+      "qqHYHqq",
+      "qHYYHHq",
+      "qHYwYHq",
+      "qHwwwHq",
+      ".qYwYq.",
+      "..qqq.."
+     ]
+    }
+   }
+  },
+  {
+   "ms": 110,
+   "parts": {
+    "glow": {"shapes": [{"type": "ring", "center": [12, 14], "radius": 10, "width": 1, "color": "y", "squash": 1}]},
+    "f": {
+     "at": [8, 7],
+     "rows": [
+      "...q...",
+      "..qq...",
+      "..qHq.q",
+      ".qHHqqq",
+      "qqHYHqq",
+      "qHYYHHq",
+      "qHYwYHq",
+      "qHwwwHq",
+      ".qYwYq.",
+      "..qqq.."
+     ]
+    }
+   }
+  },
+  {
+   "ms": 110,
+   "parts": {
+    "glow": {"shapes": [{"type": "ring", "center": [12, 14], "radius": 11, "width": 1, "color": "y", "squash": 1}]},
+    "f": {
+     "at": [8, 7],
+     "rows": [
+      "...q...",
+      "..qq...",
+      "..qHq.q",
+      ".qHHqqq",
+      "qqHYHqq",
+      "qHYYHHq",
+      "qHYwYHq",
+      "qHwwwHq",
+      ".qYwYq.",
+      "..qqq.."
+     ]
+    }
+   }
+  },
+  {
+   "ms": 110,
+   "parts": {
+    "glow": {"shapes": [{"type": "ring", "center": [12, 14], "radius": 10, "width": 1, "color": "y", "squash": 1}]},
+    "f": {
+     "at": [8, 8],
+     "rows": [
+      "...q...",
+      "..qq...",
+      "..qHq.q",
+      ".qHHqqq",
+      "qqHYHqq",
+      "qHYYHHq",
+      "qHYwYHq",
+      "qHwwwHq",
+      ".qYwYq.",
+      "..qqq.."
+     ]
+    }
+   }
+  }
+ ]
+}

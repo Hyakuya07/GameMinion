@@ -1,0 +1,29 @@
+{
+ "kind": "sprite",
+ "name": "chest_open",
+ "size": [24, 20],
+ "outline": "k",
+ "repeats": false,
+ "footprint": [20, 8],
+ "parts": {
+  "b": {
+   "at": [2, 1],
+   "rows": [
+    ".mmmmymmmmmmmmymmmm.",
+    "mlllllllllllllllllm.",
+    "mllllllllllllllllllm",
+    "kkkkkkkkkkkkkkkkkkkk",
+    "kllllllllllllllllllk",
+    "kllllllllllllllllllk",
+    "MMMMMyMMMMMMMMyMMMMm",
+    "mMMMMyMMYkkYMMyMMMMm",
+    "mMnMMyMMYkkYMMyMMMMm",
+    "mMMMMyMMYYYYMMyMMMMm",
+    "mMMMMyMMMMMMMMyMMMMm",
+    "mMMMMyMMMMMMMMyMMMmm",
+    "mmmmmymmmmmmmmymmmmm",
+    "llllllllllllllllllll"
+   ]
+  }
+ }
+}

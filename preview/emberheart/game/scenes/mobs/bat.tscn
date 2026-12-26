@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dvk2wxefnod4b"]
+
+[ext_resource type="PackedScene" uid="uid://cv3qebg8gyemi" path="res://scenes/mobs/slime.tscn" id="1_26jcs"]
+[ext_resource type="SpriteFrames" uid="uid://rda1r2f5oiw" path="res://assets/characters/bat.tres" id="2_ydfic"]
+[ext_resource type="Texture2D" uid="uid://bxnmnycnqsdlb" path="res://assets/sprites/shadow_small.png" id="3_rmjx7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xqj71"]
+size = Vector2(24, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tt7xo"]
+size = Vector2(22, 18)
+
+[node name="Bat" unique_id=62764225 instance=ExtResource("1_26jcs")]
+max_health = 2
+speed = 62.0
+weave = 0.7
+hit_and_run = true
+strike_range = 62.0
+lunge_speed = 245.0
+rest_between_attacks = 0.8
+
+[node name="Sprite" parent="." index="0" unique_id=108738958]
+sprite_frames = ExtResource("2_ydfic")
+offset = Vector2(0, -14)
+
+[node name="Hurtbox" parent="." index="2" unique_id=444837483]
+position = Vector2(0, -14)
+
+[node name="Shape" parent="Hurtbox" index="0" unique_id=701738952]
+shape = SubResource("RectangleShape2D_xqj71")
+
+[node name="Bite" parent="." index="3" unique_id=186251392]
+position = Vector2(0, -12)
+
+[node name="Shape" parent="Bite" index="0" unique_id=1458479746]
+shape = SubResource("RectangleShape2D_tt7xo")
+
+[node name="Shadow" type="Sprite2D" parent="." index="4" unique_id=791620897]
+self_modulate = Color(1, 1, 1, 0.4)
+show_behind_parent = true
+texture = ExtResource("3_rmjx7")

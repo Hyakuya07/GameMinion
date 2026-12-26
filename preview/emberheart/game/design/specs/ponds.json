@@ -1,0 +1,61 @@
+{
+ "kind": "map",
+ "name": "ponds",
+ "tileset": "meadow",
+ "seed": 21,
+ "zones": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TT........................TT",
+  "T......~~~.................T",
+  "T.....~~~~~................T",
+  "T......~~~.................T",
+  "T..........................T",
+  "T..........................T",
+  "T..........................T",
+  "pppppppp...................T",
+  "T......pppppppp......ppppppT",
+  "T.............ppppppppp...pp",
+  "T..........................T",
+  "T.............~~...........T",
+  "T...........~~~~~..........T",
+  "T............~~~~..........T",
+  "TT........................TT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "ground": {"grass": 5.0, "grass_plain": 6.0, "grass_blades": 3.0},
+ "blends": {"path": "p", "water": "~"},
+ "accents": {
+  "tiles": {"grass_tuft": 4, "clover": 4, "flowers_white": 2, "flowers_red": 1, "grass_worn": 1},
+  "cover": 0.28,
+  "patch": 4
+ },
+ "scatter": [
+  {
+   "sprites": {"oak": 5, "oak_wide": 3, "oak_young": 2, "oak_apple": 1},
+   "on": "T",
+   "density": 0.42,
+   "cluster": 0,
+   "gap": 1,
+   "jitter": 4
+  },
+  {
+   "sprites": {"bush": 4, "bush_small": 3, "bush_berry": 2, "bush_flower": 1},
+   "on": "T",
+   "density": 0.15,
+   "cluster": 0.4,
+   "gap": 0,
+   "jitter": 5
+  },
+  {
+   "sprites": {"rock": 2, "rock_small": 4, "rock_mossy": 2},
+   "on": ".",
+   "density": 0.02,
+   "cluster": 0.2,
+   "gap": 2,
+   "margin": 1
+  }
+ ],
+ "place": [["fence", 150, 120], ["fence_broken", 166, 120], ["fence_vine", 182, 120]]
+}

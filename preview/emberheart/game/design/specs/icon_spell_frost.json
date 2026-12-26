@@ -1,0 +1,26 @@
+{
+ "kind": "sprite",
+ "name": "icon_spell_frost",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 2],
+   "rows": [
+    ".....w.....",
+    "...i.w.i...",
+    "....iwi....",
+    ".i...w...i.",
+    "..i..w..i..",
+    "wwwwwwwwwww",
+    "..i..w..i..",
+    ".i...w...i.",
+    "....iwi....",
+    "...i.w.i...",
+    ".....w....."
+   ]
+  }
+ }
+}

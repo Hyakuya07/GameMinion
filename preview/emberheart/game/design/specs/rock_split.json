@@ -1,0 +1,37 @@
+{
+ "kind": "sprite",
+ "name": "rock_split",
+ "size": [20, 16],
+ "outline": "k",
+ "repeats": true,
+ "parts": {
+  "r": {
+   "at": [2, 2],
+   "rows": [
+    ".....bcccb......",
+    "...bbccccbbb....",
+    "..bbccwccbbbba..",
+    ".bbbccccbbbbaa..",
+    ".bbbbccbbbbbaaa.",
+    "bbbbbbbbbbbaaaa.",
+    "bbbbbbbbabbaaaoa",
+    "abbbbbbaabaaaooa",
+    "aabbbbaaaaaaoooo",
+    ".aaaaaaaaaooooo.",
+    "..oaaoooooooo..."
+   ]
+  },
+  "crack": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "line", "points": [[10, 2], [9, 5]], "color": "o"},
+    {"type": "line", "points": [[9, 5], [11, 8]], "color": "o"},
+    {"type": "line", "points": [[11, 8], [10, 12]], "color": "o"},
+    {"type": "pixels", "points": [[11, 5, "c"], [12, 8, "c"]]}
+   ]
+  },
+  "chip": {"at": [15, 10], "rows": [".bb.", "bbba", "aaao"]}
+ },
+ "family": "rock",
+ "footprint": [16, 8]
+}

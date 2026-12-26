@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bo61fev7vefmp"]
+
+[ext_resource type="PackedScene" uid="uid://js14b1kilti6" path="res://scenes/combat/spit.tscn" id="1_pjyma"]
+[ext_resource type="SpriteFrames" uid="uid://c43of6d5lif5y" path="res://assets/effects/golem_fist.tres" id="2_iyanr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fps4r"]
+radius = 9.0
+
+[node name="GolemFist" unique_id=1526284162 instance=ExtResource("1_pjyma")]
+speed = 165.0
+force = 220.0
+lifetime = 2.0
+burst_effect = "rock_burst"
+turns_to_face = true
+
+[node name="Sprite" parent="." index="0" unique_id=704836977]
+sprite_frames = ExtResource("2_iyanr")
+
+[node name="Shape" parent="." index="1" unique_id=1092781]
+shape = SubResource("CircleShape2D_fps4r")
+
+[node name="Trail" parent="." index="2" unique_id=1586479430]
+amount = 14
+color = Color(0.7019608, 0.5647059, 0.40784314, 1)

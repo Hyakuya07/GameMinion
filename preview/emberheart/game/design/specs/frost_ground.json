@@ -1,0 +1,91 @@
+{
+ "kind": "effect",
+ "name": "frost_ground",
+ "size": [96, 48],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 700,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [8, 4, 80, 40], "color": "p"},
+      {"type": "ellipse", "box": [12, 6, 72, 36], "color": "i"},
+      {"type": "line", "points": [[14, 18], [24, 14], [34, 18], [26, 24], [14, 18]], "color": "w"},
+      {"type": "line", "points": [[40, 12], [50, 10], [54, 16]], "color": "w"},
+      {"type": "line", "points": [[60, 24], [72, 22], [78, 28]], "color": "w"},
+      {"type": "line", "points": [[70, 12], [80, 14]], "color": "w"},
+      {"type": "line", "points": [[36, 34], [48, 36], [54, 32]], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 300,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [48, 24], "radius": 38, "width": 3, "color": "p", "squash": 0.5},
+      {"type": "ring", "center": [48, 24], "radius": 30, "width": 8, "color": "i", "squash": 0.5},
+      {"type": "line", "points": [[14, 18], [24, 14], [34, 18], [26, 24], [14, 18]], "color": "w"},
+      {"type": "line", "points": [[40, 12], [50, 10], [54, 16]], "color": "w"},
+      {"type": "line", "points": [[60, 24], [72, 22], [78, 28]], "color": "w"},
+      {"type": "line", "points": [[70, 12], [80, 14]], "color": "w"},
+      {"type": "line", "points": [[36, 34], [48, 36], [54, 32]], "color": "w"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 250,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [48, 24], "radius": 36, "width": 3, "color": "i", "squash": 0.5},
+      {"type": "line", "points": [[14, 18], [24, 14], [34, 18], [26, 24], [14, 18]], "color": "i"},
+      {"type": "line", "points": [[40, 12], [50, 10], [54, 16]], "color": "i"},
+      {"type": "line", "points": [[60, 24], [72, 22], [78, 28]], "color": "i"},
+      {"type": "line", "points": [[70, 12], [80, 14]], "color": "i"},
+      {"type": "line", "points": [[36, 34], [48, 36], [54, 32]], "color": "i"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 250,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "line", "points": [[14, 18], [24, 14], [34, 18], [26, 24], [14, 18]], "color": "p"},
+      {"type": "line", "points": [[40, 12], [50, 10], [54, 16]], "color": "p"},
+      {"type": "line", "points": [[60, 24], [72, 22], [78, 28]], "color": "p"},
+      {"type": "line", "points": [[70, 12], [80, 14]], "color": "p"},
+      {"type": "line", "points": [[36, 34], [48, 36], [54, 32]], "color": "p"}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 200,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {
+       "type": "dots",
+       "center": [48, 24],
+       "count": 14,
+       "inner": 10,
+       "outer": 36,
+       "jitter": 0.4,
+       "seed": 3,
+       "color": "p",
+       "size": 1,
+       "squash": 0.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

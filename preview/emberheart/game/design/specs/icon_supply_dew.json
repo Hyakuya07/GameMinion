@@ -1,0 +1,26 @@
+{
+ "kind": "sprite",
+ "name": "icon_supply_dew",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [4, 1],
+   "rows": [
+    "..MMM...",
+    "..mMm...",
+    "..cwc...",
+    "..cwc...",
+    ".cwppb..",
+    "cwpwppPb",
+    "cpwwwpPb",
+    "cppwppPb",
+    "cppppPPb",
+    ".bPPPPb.",
+    "..bbbb.."
+   ]
+  }
+ }
+}

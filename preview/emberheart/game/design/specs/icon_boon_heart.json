@@ -1,0 +1,25 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_heart",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 3],
+   "rows": [
+    ".qqq..qqq.",
+    "qQQqqqqqqq",
+    "qQwqqqqqqR",
+    "qQqqqqqqqR",
+    "qqqqqqqqqR",
+    ".qqqqqqqR.",
+    "..qqqqqR..",
+    "...qqqR...",
+    "....qR...."
+   ]
+  },
+  "plus": {"at": [10, 10], "rows": [".ww..", ".ww..", "wwwww", ".ww.."]}
+ }
+}

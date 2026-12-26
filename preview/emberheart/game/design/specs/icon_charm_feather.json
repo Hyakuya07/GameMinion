@@ -1,0 +1,27 @@
+{
+ "kind": "sprite",
+ "name": "icon_charm_feather",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 1],
+   "rows": [
+    "........wwww",
+    "......wwwTT.",
+    ".....wwTwT..",
+    "...wwwTwTT..",
+    "..wwwTwTT...",
+    "..wwTwTTT...",
+    ".wwTwTTT....",
+    ".wTwTTT.....",
+    ".TwTT.......",
+    ".wT.........",
+    "n...........",
+    "n..........."
+   ]
+  }
+ }
+}

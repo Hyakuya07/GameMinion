@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://js6kyej1op78"]
+
+[ext_resource type="PackedScene" uid="uid://cv3qebg8gyemi" path="res://scenes/mobs/slime.tscn" id="1_qswt3"]
+[ext_resource type="SpriteFrames" uid="uid://g2g5rwmlowfs" path="res://assets/characters/boar.tres" id="2_tl7dv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_udggw"]
+size = Vector2(26, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hpkcs"]
+size = Vector2(38, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wgpxl"]
+size = Vector2(36, 18)
+
+[node name="Boar" unique_id=62764225 instance=ExtResource("1_qswt3")]
+attack = 2
+max_health = 6
+damage = 2
+heavy = true
+speed = 36.0
+strike_range = 130.0
+lunge_speed = 215.0
+
+[node name="Sprite" parent="." index="0" unique_id=108738958]
+sprite_frames = ExtResource("2_tl7dv")
+offset = Vector2(0, -15)
+
+[node name="Body" parent="." index="1" unique_id=1779843559]
+shape = SubResource("RectangleShape2D_udggw")
+
+[node name="Hurtbox" parent="." index="2" unique_id=444837483]
+position = Vector2(0, -13)
+
+[node name="Shape" parent="Hurtbox" index="0" unique_id=701738952]
+shape = SubResource("RectangleShape2D_hpkcs")
+
+[node name="Bite" parent="." index="3" unique_id=186251392]
+position = Vector2(0, -10)
+
+[node name="Shape" parent="Bite" index="0" unique_id=1458479746]
+shape = SubResource("RectangleShape2D_wgpxl")

@@ -1,0 +1,28 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_well",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 2],
+   "rows": [
+    "....p.....",
+    "....pp....",
+    "...ppp....",
+    "..pipp....",
+    "..pippp...",
+    ".pipppp...",
+    ".piippppP.",
+    "pippppppP.",
+    "pippppppPP",
+    "pppppppPPP",
+    ".pppppPPP.",
+    "..PPPPPP.."
+   ]
+  },
+  "plus": {"at": [10, 10], "rows": [".ww..", ".ww..", "wwwww", ".ww.."]}
+ }
+}

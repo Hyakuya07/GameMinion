@@ -1,0 +1,22 @@
+{
+ "kind": "font",
+ "name": "title_gold",
+ "from": "pixel",
+ "glyphs": {},
+ "style": {
+  "scale": 3,
+  "fill": [
+   "w",
+   "Y",
+   "Y",
+   "H",
+   "y"
+  ],
+  "shine": "w",
+  "outline": "h",
+  "outline_width": 2,
+  "shadow": "k",
+  "shadow_offset": [0, 2]
+ },
+ "spacing": 1
+}

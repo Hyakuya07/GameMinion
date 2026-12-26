@@ -1,0 +1,52 @@
+{
+ "kind": "sprite",
+ "name": "fence_vine",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": true,
+ "parts": {
+  "rails": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [0, 6, 16, 2], "color": "M"},
+    {"type": "rect", "box": [0, 10, 16, 2], "color": "m"},
+    {"type": "line", "points": [[0, 6], [15, 6]], "color": "n"}
+   ]
+  },
+  "posts": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [2, 3, 3, 11], "color": "M"},
+    {"type": "rect", "box": [11, 3, 3, 11], "color": "M"},
+    {"type": "rect", "box": [4, 3, 1, 11], "color": "m"},
+    {"type": "rect", "box": [13, 3, 1, 11], "color": "m"},
+    {"type": "pixels", "points": [[2, 3, "n"], [3, 3, "n"], [11, 3, "n"], [12, 3, "n"]]}
+   ]
+  },
+  "vine": {
+   "at": [0, 0],
+   "shapes": [
+    {
+     "type": "pixels",
+     "points": [
+      [3, 5, "F"],
+      [4, 7, "F"],
+      [5, 6, "F"],
+      [6, 8, "F"],
+      [8, 7, "F"],
+      [9, 9, "F"],
+      [12, 5, "F"],
+      [12, 8, "F"]
+     ]
+    },
+    {
+     "type": "pixels",
+     "points": [[4, 6, "f"], [5, 8, "f"], [7, 8, "f"], [8, 9, "f"], [12, 6, "f"], [11, 9, "f"]]
+    },
+    {"type": "pixels", "points": [[6, 7, "q"], [12, 4, "q"]]}
+   ]
+  }
+ },
+ "family": "fence",
+ "footprint": [16, 4]
+}

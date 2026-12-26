@@ -1,0 +1,13 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_cinder",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {"at": [5, 2], "rows": ["MMMMM.", "MnnMm.", "MMMMm.", "MMMMm.", "MMMMMMM.", "MMMMMMMM", "mmmmmmmm"]},
+  "b": {"at": [1, 8], "rows": ["..q..", ".qHq.", ".qHqq", "qHYHq", "qYwYq", ".qYq."]},
+  "c": {"at": [6, 10], "rows": ["..q...", ".qHq.q", "qHYHqH", "qYwYqY"]}
+ }
+}

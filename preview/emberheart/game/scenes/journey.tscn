@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/journey.gd" id="journey"]
+[ext_resource type="PackedScene" path="res://scenes/hero.tscn" id="hero"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/messages.tscn" id="messages"]
+[ext_resource type="Script" path="res://scripts/ui/screens.gd" id="screens"]
+[ext_resource type="FontFile" path="res://assets/fonts/pixel.fnt" id="font"]
+
+[node name="Journey" type="Node2D"]
+script = ExtResource("journey")
+
+[node name="Light" type="CanvasModulate" parent="."]
+
+[node name="World" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Player" parent="World" instance=ExtResource("hero")]
+position = Vector2(44, 156)
+
+[node name="Camera" type="Camera2D" parent="World/Player"]
+limit_left = 0
+limit_top = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="Prompt" type="Label" parent="."]
+visible = false
+z_index = 20
+custom_minimum_size = Vector2(120, 0)
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 9
+horizontal_alignment = 1
+
+[node name="Snow" type="CPUParticles2D" parent="."]
+visible = false
+z_index = 15
+position = Vector2(224, -10)
+emitting = false
+amount = 70
+lifetime = 9.0
+preprocess = 9.0
+emission_shape = 3
+emission_rect_extents = Vector2(260, 4)
+direction = Vector2(-0.4, 1)
+spread = 12.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 24.0
+initial_velocity_max = 44.0
+color = Color(0.97, 0.97, 0.94, 0.8)
+
+[node name="Hud" parent="." instance=ExtResource("hud")]
+
+[node name="Messages" parent="." instance=ExtResource("messages")]
+
+[node name="Screens" type="CanvasLayer" parent="."]
+script = ExtResource("screens")

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://g52qi8uoltdv"
+path="res://.godot/imported/banner.fnt-001dc5ff30043d7c429a5e692bc6789c.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/banner.fnt"
+dest_files=["res://.godot/imported/banner.fnt-001dc5ff30043d7c429a5e692bc6789c.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,26 @@
+{
+ "kind": "sprite",
+ "name": "icon_spell_gale",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 2],
+   "rows": [
+    "....TTTT....",
+    "...T...wT...",
+    "........wT..",
+    "TTTTTTTTwT..",
+    "wwwwwwwww...",
+    "............",
+    "TTTTTTTTTTT.",
+    "wwwwwwwwwwwT",
+    ".........wwT",
+    ".....T...wT.",
+    "......TTTT.."
+   ]
+  }
+ }
+}

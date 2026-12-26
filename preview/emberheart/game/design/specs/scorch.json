@@ -1,0 +1,81 @@
+{
+ "kind": "effect",
+ "name": "scorch",
+ "size": [32, 16],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 400,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [4, 4, 24, 8], "color": "l"},
+      {
+       "type": "dots",
+       "center": [16, 8],
+       "count": 9,
+       "inner": 2,
+       "outer": 10,
+       "seed": 1,
+       "squash": 0.4,
+       "size": 1,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "r"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 400,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [5, 5, 22, 6], "color": "l"},
+      {
+       "type": "dots",
+       "center": [16, 8],
+       "count": 5,
+       "inner": 2,
+       "outer": 9,
+       "seed": 2,
+       "squash": 0.4,
+       "size": 1,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "r"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ms": 400,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ellipse", "box": [8, 6, 16, 4], "color": "l"},
+      {
+       "type": "dots",
+       "center": [16, 8],
+       "count": 2,
+       "inner": 2,
+       "outer": 6,
+       "seed": 3,
+       "squash": 0.4,
+       "size": 1,
+       "jitter": 0.3,
+       "width": 2,
+       "turn": 0,
+       "color": "r"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

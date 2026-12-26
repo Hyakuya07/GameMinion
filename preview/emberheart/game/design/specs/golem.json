@@ -1,0 +1,523 @@
+{
+ "kind": "character",
+ "name": "golem",
+ "size": [96, 92],
+ "outline": "k",
+ "views": {
+  "left": {
+   "parts": {
+    "fist_far": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "polygon",
+       "points": [[70, 44], [82, 44], [86, 48], [86, 58], [82, 62], [70, 62], [66, 58], [66, 48]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[70, 44], [81, 44], [82, 48], [78, 54], [70, 57], [66, 58], [66, 48]],
+       "color": "b"
+      },
+      {
+       "type": "polygon",
+       "points": [[70, 44], [78, 44], [74, 47], [70, 48], [67, 50], [67, 48]],
+       "color": "c"
+      },
+      {"type": "line", "points": [[71, 56], [71, 60]], "color": "a"},
+      {"type": "line", "points": [[76, 56], [76, 60]], "color": "a"},
+      {"type": "line", "points": [[70, 50], [74, 52]], "color": "k"},
+      {"type": "rect", "box": [74, 44, 7, 2], "color": "F"},
+      {"type": "pixels", "points": [[74, 46], [76, 46], [78, 47], [80, 46]], "color": "f"},
+      {"type": "pixels", "points": [[75, 44], [77, 44]], "color": "G"}
+     ],
+     "poses": {
+      "slab": {
+       "at": [0, 0],
+       "shapes": [
+        {
+         "type": "polygon",
+         "points": [[68, 50], [84, 50], [88, 54], [88, 59], [84, 63], [68, 63], [64, 59], [64, 54]],
+         "color": "a"
+        },
+        {
+         "type": "polygon",
+         "points": [[68, 50], [83, 50], [84, 54], [80, 55], [68, 58], [64, 59], [64, 54]],
+         "color": "b"
+        },
+        {
+         "type": "polygon",
+         "points": [[68, 50], [80, 50], [76, 52], [68, 53], [65, 54], [65, 54]],
+         "color": "c"
+        },
+        {"type": "line", "points": [[70, 58], [70, 62]], "color": "k"},
+        {"type": "line", "points": [[77, 58], [77, 62]], "color": "k"}
+       ]
+      }
+     }
+    },
+    "leg_far": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "polygon",
+       "points": [[51, 58], [60, 58], [63, 61], [63, 75], [60, 78], [51, 78], [48, 75], [48, 61]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[51, 58], [59, 58], [60, 61], [57, 72], [51, 74], [48, 75], [48, 61]],
+       "color": "b"
+      },
+      {
+       "type": "polygon",
+       "points": [[51, 58], [57, 58], [54, 62], [51, 63], [49, 64], [49, 61]],
+       "color": "c"
+      }
+     ]
+    },
+    "leg": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "polygon",
+       "points": [[31, 59], [40, 59], [43, 62], [43, 76], [40, 79], [31, 79], [28, 76], [28, 62]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[31, 59], [39, 59], [40, 62], [37, 73], [31, 75], [28, 76], [28, 62]],
+       "color": "b"
+      },
+      {
+       "type": "polygon",
+       "points": [[31, 59], [37, 59], [34, 63], [31, 64], [29, 65], [29, 62]],
+       "color": "c"
+      }
+     ]
+    },
+    "torso": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "polygon",
+       "points": [[32, 26], [58, 26], [66, 34], [66, 50], [58, 58], [32, 58], [24, 50], [24, 34]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[32, 26], [57, 26], [58, 34], [50, 42], [32, 49], [24, 50], [24, 34]],
+       "color": "b"
+      },
+      {
+       "type": "polygon",
+       "points": [[32, 26], [50, 26], [42, 32], [32, 34], [25, 36], [25, 34]],
+       "color": "c"
+      },
+      {"type": "rect", "box": [28, 26, 14, 2], "color": "F"},
+      {
+       "type": "pixels",
+       "points": [[28, 28], [30, 28], [32, 29], [34, 28], [36, 28], [38, 29], [40, 28]],
+       "color": "f"
+      },
+      {"type": "pixels", "points": [[29, 26], [35, 26]], "color": "G"},
+      {"type": "rect", "box": [50, 27, 10, 2], "color": "F"},
+      {"type": "pixels", "points": [[50, 29], [52, 29], [54, 30], [56, 29], [58, 29]], "color": "f"},
+      {"type": "pixels", "points": [[51, 27], [55, 27]], "color": "G"},
+      {"type": "line", "points": [[27, 44], [33, 42], [35, 48]], "color": "k"},
+      {"type": "line", "points": [[62, 34], [57, 38], [59, 43]], "color": "k"},
+      {"type": "ellipse", "box": [36, 34, 16, 16], "color": "k"},
+      {"type": "ellipse", "box": [37, 35, 14, 14], "color": "R"},
+      {"type": "ellipse", "box": [39, 37, 10, 10], "color": "q"},
+      {"type": "ellipse", "box": [42, 40, 5, 5], "color": "Q"},
+      {"type": "pixels", "points": [[41, 38], [42, 38]], "color": "w"}
+     ],
+     "poses": {
+      "hot": {
+       "at": [0, 0],
+       "shapes": [
+        {
+         "type": "polygon",
+         "points": [[32, 26], [58, 26], [66, 34], [66, 50], [58, 58], [32, 58], [24, 50], [24, 34]],
+         "color": "a"
+        },
+        {
+         "type": "polygon",
+         "points": [[32, 26], [57, 26], [58, 34], [50, 42], [32, 49], [24, 50], [24, 34]],
+         "color": "b"
+        },
+        {
+         "type": "polygon",
+         "points": [[32, 26], [50, 26], [42, 32], [32, 34], [25, 36], [25, 34]],
+         "color": "c"
+        },
+        {"type": "rect", "box": [28, 26, 14, 2], "color": "F"},
+        {
+         "type": "pixels",
+         "points": [[28, 28], [30, 28], [32, 29], [34, 28], [36, 28], [38, 29], [40, 28]],
+         "color": "f"
+        },
+        {"type": "pixels", "points": [[29, 26], [35, 26]], "color": "G"},
+        {"type": "rect", "box": [50, 27, 10, 2], "color": "F"},
+        {"type": "pixels", "points": [[50, 29], [52, 29], [54, 30], [56, 29], [58, 29]], "color": "f"},
+        {"type": "pixels", "points": [[51, 27], [55, 27]], "color": "G"},
+        {"type": "line", "points": [[27, 44], [33, 42], [35, 48]], "color": "k"},
+        {"type": "line", "points": [[62, 34], [57, 38], [59, 43]], "color": "k"},
+        {"type": "ellipse", "box": [36, 34, 16, 16], "color": "k"},
+        {"type": "ellipse", "box": [37, 35, 14, 14], "color": "q"},
+        {"type": "ellipse", "box": [39, 37, 10, 10], "color": "Y"},
+        {"type": "ellipse", "box": [42, 40, 5, 5], "color": "w"},
+        {"type": "pixels", "points": [[41, 38], [42, 38]], "color": "w"}
+       ]
+      },
+      "dark": {
+       "at": [0, 0],
+       "shapes": [
+        {
+         "type": "polygon",
+         "points": [[32, 26], [58, 26], [66, 34], [66, 50], [58, 58], [32, 58], [24, 50], [24, 34]],
+         "color": "a"
+        },
+        {
+         "type": "polygon",
+         "points": [[32, 26], [57, 26], [58, 34], [50, 42], [32, 49], [24, 50], [24, 34]],
+         "color": "b"
+        },
+        {
+         "type": "polygon",
+         "points": [[32, 26], [50, 26], [42, 32], [32, 34], [25, 36], [25, 34]],
+         "color": "c"
+        },
+        {"type": "rect", "box": [28, 26, 14, 2], "color": "F"},
+        {
+         "type": "pixels",
+         "points": [[28, 28], [30, 28], [32, 29], [34, 28], [36, 28], [38, 29], [40, 28]],
+         "color": "f"
+        },
+        {"type": "pixels", "points": [[29, 26], [35, 26]], "color": "G"},
+        {"type": "rect", "box": [50, 27, 10, 2], "color": "F"},
+        {"type": "pixels", "points": [[50, 29], [52, 29], [54, 30], [56, 29], [58, 29]], "color": "f"},
+        {"type": "pixels", "points": [[51, 27], [55, 27]], "color": "G"},
+        {"type": "line", "points": [[27, 44], [33, 42], [35, 48]], "color": "k"},
+        {"type": "line", "points": [[62, 34], [57, 38], [59, 43]], "color": "k"},
+        {"type": "ellipse", "box": [36, 34, 16, 16], "color": "k"},
+        {"type": "ellipse", "box": [37, 35, 14, 14], "color": "a"},
+        {"type": "ellipse", "box": [39, 37, 10, 10], "color": "a"},
+        {"type": "ellipse", "box": [42, 40, 5, 5], "color": "a"},
+        {"type": "pixels", "points": [[41, 38], [42, 38]], "color": "w"}
+       ]
+      }
+     }
+    },
+    "head": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "polygon",
+       "points": [[37, 8], [53, 8], [57, 12], [57, 23], [53, 27], [37, 27], [33, 23], [33, 12]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[37, 8], [52, 8], [53, 12], [49, 19], [37, 22], [33, 23], [33, 12]],
+       "color": "b"
+      },
+      {"type": "polygon", "points": [[37, 8], [49, 8], [45, 11], [37, 12], [34, 14], [34, 12]], "color": "c"},
+      {"type": "rect", "box": [40, 7, 12, 2], "color": "F"},
+      {"type": "pixels", "points": [[40, 9], [42, 9], [44, 10], [46, 9], [48, 9], [50, 10]], "color": "f"},
+      {"type": "pixels", "points": [[41, 7], [46, 7]], "color": "G"},
+      {"type": "rect", "box": [34, 15, 17, 6], "color": "k"},
+      {"type": "rect", "box": [35, 16, 5, 4], "color": "q"},
+      {"type": "rect", "box": [44, 16, 5, 4], "color": "q"},
+      {"type": "rect", "box": [36, 17, 2, 2], "color": "Y"},
+      {"type": "rect", "box": [45, 17, 2, 2], "color": "Y"},
+      {"type": "line", "points": [[36, 24], [48, 24]], "color": "a"},
+      {"type": "pixels", "points": [[38, 24], [42, 24], [46, 24]], "color": "k"}
+     ],
+     "poses": {
+      "hot": {
+       "at": [0, 0],
+       "shapes": [
+        {
+         "type": "polygon",
+         "points": [[37, 8], [53, 8], [57, 12], [57, 23], [53, 27], [37, 27], [33, 23], [33, 12]],
+         "color": "a"
+        },
+        {
+         "type": "polygon",
+         "points": [[37, 8], [52, 8], [53, 12], [49, 19], [37, 22], [33, 23], [33, 12]],
+         "color": "b"
+        },
+        {
+         "type": "polygon",
+         "points": [[37, 8], [49, 8], [45, 11], [37, 12], [34, 14], [34, 12]],
+         "color": "c"
+        },
+        {"type": "rect", "box": [40, 7, 12, 2], "color": "F"},
+        {"type": "pixels", "points": [[40, 9], [42, 9], [44, 10], [46, 9], [48, 9], [50, 10]], "color": "f"},
+        {"type": "pixels", "points": [[41, 7], [46, 7]], "color": "G"},
+        {"type": "rect", "box": [34, 15, 17, 6], "color": "k"},
+        {"type": "rect", "box": [35, 16, 5, 4], "color": "Y"},
+        {"type": "rect", "box": [44, 16, 5, 4], "color": "Y"},
+        {"type": "rect", "box": [36, 17, 2, 2], "color": "w"},
+        {"type": "rect", "box": [45, 17, 2, 2], "color": "w"},
+        {"type": "line", "points": [[36, 24], [48, 24]], "color": "a"},
+        {"type": "pixels", "points": [[38, 24], [42, 24], [46, 24]], "color": "k"}
+       ]
+      },
+      "dark": {
+       "at": [0, 0],
+       "shapes": [
+        {
+         "type": "polygon",
+         "points": [[37, 8], [53, 8], [57, 12], [57, 23], [53, 27], [37, 27], [33, 23], [33, 12]],
+         "color": "a"
+        },
+        {
+         "type": "polygon",
+         "points": [[37, 8], [52, 8], [53, 12], [49, 19], [37, 22], [33, 23], [33, 12]],
+         "color": "b"
+        },
+        {
+         "type": "polygon",
+         "points": [[37, 8], [49, 8], [45, 11], [37, 12], [34, 14], [34, 12]],
+         "color": "c"
+        },
+        {"type": "rect", "box": [40, 7, 12, 2], "color": "F"},
+        {"type": "pixels", "points": [[40, 9], [42, 9], [44, 10], [46, 9], [48, 9], [50, 10]], "color": "f"},
+        {"type": "pixels", "points": [[41, 7], [46, 7]], "color": "G"},
+        {"type": "rect", "box": [34, 15, 17, 6], "color": "k"},
+        {"type": "rect", "box": [35, 16, 5, 4], "color": "a"},
+        {"type": "rect", "box": [44, 16, 5, 4], "color": "a"},
+        {"type": "rect", "box": [36, 17, 2, 2], "color": "b"},
+        {"type": "rect", "box": [45, 17, 2, 2], "color": "b"},
+        {"type": "line", "points": [[36, 24], [48, 24]], "color": "a"},
+        {"type": "pixels", "points": [[38, 24], [42, 24], [46, 24]], "color": "k"}
+       ]
+      }
+     }
+    },
+    "fist": {
+     "at": [0, 0],
+     "shapes": [
+      {
+       "type": "polygon",
+       "points": [[6, 44], [18, 44], [22, 48], [22, 58], [18, 62], [6, 62], [2, 58], [2, 48]],
+       "color": "a"
+      },
+      {
+       "type": "polygon",
+       "points": [[6, 44], [17, 44], [18, 48], [14, 54], [6, 57], [2, 58], [2, 48]],
+       "color": "b"
+      },
+      {"type": "polygon", "points": [[6, 44], [14, 44], [10, 47], [6, 48], [3, 50], [3, 48]], "color": "c"},
+      {"type": "line", "points": [[7, 56], [7, 60]], "color": "a"},
+      {"type": "line", "points": [[12, 56], [12, 60]], "color": "a"},
+      {"type": "line", "points": [[6, 50], [10, 52]], "color": "k"},
+      {"type": "rect", "box": [10, 44, 7, 2], "color": "F"},
+      {"type": "pixels", "points": [[10, 46], [12, 46], [14, 47], [16, 46]], "color": "f"},
+      {"type": "pixels", "points": [[11, 44], [13, 44]], "color": "G"}
+     ],
+     "poses": {
+      "slab": {
+       "at": [0, 0],
+       "shapes": [
+        {
+         "type": "polygon",
+         "points": [[4, 50], [20, 50], [24, 54], [24, 59], [20, 63], [4, 63], [0, 59], [0, 54]],
+         "color": "a"
+        },
+        {
+         "type": "polygon",
+         "points": [[4, 50], [19, 50], [20, 54], [16, 55], [4, 58], [0, 59], [0, 54]],
+         "color": "b"
+        },
+        {"type": "polygon", "points": [[4, 50], [16, 50], [12, 52], [4, 53], [1, 54], [1, 54]], "color": "c"},
+        {"type": "line", "points": [[6, 58], [6, 62]], "color": "k"},
+        {"type": "line", "points": [[13, 58], [13, 62]], "color": "k"}
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "animations": {
+  "idle": {
+   "loop": true,
+   "frames": [
+    {"ms": 240, "move": {}},
+    {"ms": 240, "move": {"torso": [0, 1], "head": [0, 1], "fist": [0, -1], "fist_far": [0, -2]}},
+    {"ms": 240, "move": {"torso": [0, 1], "head": [0, 1], "fist": [0, -2], "fist_far": [0, -1]}},
+    {"ms": 240, "move": {"fist": [0, -1], "fist_far": [0, 0]}}
+   ]
+  },
+  "move": {
+   "loop": true,
+   "frames": [
+    {"ms": 170, "move": {"leg": [-3, -2], "fist": [2, -2], "fist_far": [-3, 0]}},
+    {"ms": 170, "move": {"torso": [0, 1], "head": [0, 1], "leg": [-3, 0], "fist": [1, -1]}},
+    {"ms": 170, "move": {"leg_far": [-3, -2], "fist": [-3, 0], "fist_far": [2, -2]}},
+    {"ms": 170, "move": {"torso": [0, 1], "head": [0, 1], "leg_far": [-3, 0], "fist_far": [1, -1]}}
+   ]
+  },
+  "windup": {
+   "loop": false,
+   "frames": [
+    {"ms": 150, "move": {"torso": [0, 2], "head": [0, 2], "fist": [2, -14], "fist_far": [-2, -14]}},
+    {"ms": 150, "move": {"torso": [0, 1], "head": [0, 1], "fist": [6, -34], "fist_far": [-6, -34]}},
+    {
+     "ms": 120,
+     "move": {"head": [0, 1], "fist": [8, -42], "fist_far": [-8, -42]},
+     "pose": {"torso": "hot", "head": "hot"}
+    },
+    {
+     "ms": 360,
+     "move": {"head": [0, 2], "fist": [9, -44], "fist_far": [-9, -44]},
+     "pose": {"torso": "hot", "head": "hot"},
+     "all": [0, 1]
+    }
+   ]
+  },
+  "strike": {
+   "loop": false,
+   "frames": [
+    {
+     "ms": 260,
+     "move": {"torso": [0, 6], "head": [0, 6], "fist": [0, 16], "fist_far": [0, 16]},
+     "pose": {"torso": "hot", "head": "hot", "fist": "slab", "fist_far": "slab"}
+    },
+    {"ms": 140, "move": {"torso": [0, 4], "head": [0, 4], "fist": [0, 14], "fist_far": [0, 14]}}
+   ]
+  },
+  "call_windup": {
+   "loop": false,
+   "frames": [
+    {"ms": 160, "move": {"torso": [0, 1], "head": [0, 1], "fist": [8, 2], "fist_far": [-8, 2]}},
+    {
+     "ms": 160,
+     "move": {"torso": [0, 2], "head": [0, 2], "fist": [14, -2], "fist_far": [-14, -2]},
+     "pose": {"torso": "hot"}
+    },
+    {
+     "ms": 130,
+     "move": {"torso": [0, 2], "head": [0, 2], "fist": [15, -3], "fist_far": [-15, -3]},
+     "pose": {"torso": "hot", "head": "hot"}
+    },
+    {
+     "ms": 300,
+     "move": {"torso": [0, 3], "head": [0, 3], "fist": [16, -3], "fist_far": [-16, -3]},
+     "pose": {"torso": "hot", "head": "hot"}
+    }
+   ]
+  },
+  "call": {
+   "loop": false,
+   "frames": [
+    {
+     "ms": 600,
+     "move": {"head": [0, -3], "torso": [0, -1], "fist": [-1, -30], "fist_far": [1, -30]},
+     "pose": {"torso": "hot", "head": "hot"},
+     "overlay": {
+      "shapes": [
+       {
+        "type": "burst",
+        "center": [44, 42],
+        "count": 9,
+        "inner": 9,
+        "outer": 20,
+        "width": 3,
+        "color": "Y",
+        "seed": 3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "punch_windup": {
+   "loop": false,
+   "frames": [
+    {"ms": 130, "move": {"fist": [8, -4]}},
+    {"ms": 130, "move": {"fist": [16, -6], "torso": [2, 0], "head": [1, 0]}},
+    {
+     "ms": 110,
+     "move": {"fist": [20, -7], "torso": [3, 0], "head": [2, 0]},
+     "pose": {"torso": "hot", "head": "hot"}
+    },
+    {
+     "ms": 280,
+     "move": {"fist": [22, -7], "torso": [3, 0], "head": [2, 1]},
+     "pose": {"torso": "hot", "head": "hot"},
+     "all": [1, 0]
+    }
+   ]
+  },
+  "punch": {
+   "loop": false,
+   "frames": [
+    {
+     "ms": 300,
+     "move": {"fist": [-2, 0], "torso": [-5, 2], "head": [-7, 3], "fist_far": [4, -4]},
+     "pose": {"torso": "hot", "head": "hot"},
+     "hide": ["fist"]
+    }
+   ]
+  },
+  "recover": {
+   "loop": false,
+   "frames": [
+    {
+     "ms": 330,
+     "move": {"torso": [0, 5], "head": [0, 5], "fist": [0, 14], "fist_far": [0, 14]},
+     "pose": {"torso": "dark", "head": "dark"}
+    },
+    {
+     "ms": 330,
+     "move": {"torso": [0, 5], "head": [0, 7], "fist": [0, 14], "fist_far": [0, 14]},
+     "pose": {"torso": "dark", "head": "dark"}
+    },
+    {
+     "ms": 330,
+     "move": {"torso": [0, 5], "head": [0, 5], "fist": [0, 14], "fist_far": [0, 14]},
+     "pose": {"torso": "dark", "head": "dark"}
+    },
+    {"ms": 200, "move": {"torso": [0, 2], "head": [0, 2], "fist": [0, 6], "fist_far": [0, 6]}}
+   ]
+  },
+  "hurt": {"loop": false, "frames": [{"ms": 140, "move": {"head": [3, 0], "torso": [2, 0]}}]},
+  "defeat": {
+   "loop": false,
+   "frames": [
+    {
+     "ms": 260,
+     "move": {"head": [3, -2], "torso": [1, 0], "fist": [-1, 6], "fist_far": [1, 6]},
+     "pose": {"torso": "hot", "head": "hot"}
+    },
+    {
+     "ms": 260,
+     "move": {"head": [-2, 3], "torso": [0, 3], "fist": [-1, 16], "fist_far": [1, 16]},
+     "pose": {"torso": "hot", "head": "hot"}
+    },
+    {
+     "ms": 220,
+     "move": {"head": [-6, 24], "torso": [0, 10], "fist": [-1, 17], "fist_far": [1, 17]},
+     "pose": {"torso": "dark", "head": "dark"}
+    },
+    {
+     "ms": 1000,
+     "move": {
+      "head": [-20, 52],
+      "torso": [0, 21],
+      "fist": [-1, 17],
+      "fist_far": [3, 17],
+      "leg": [-5, 2],
+      "leg_far": [6, 2]
+     },
+     "pose": {"torso": "dark", "head": "dark"}
+    }
+   ]
+  }
+ },
+ "origin": [3, 9]
+}

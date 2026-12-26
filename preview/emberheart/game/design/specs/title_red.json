@@ -1,0 +1,22 @@
+{
+ "kind": "font",
+ "name": "title_red",
+ "from": "pixel",
+ "glyphs": {},
+ "style": {
+  "scale": 4,
+  "fill": [
+   "Q",
+   "q",
+   "q",
+   "R",
+   "R"
+  ],
+  "shine": "4",
+  "outline": "r",
+  "outline_width": 2,
+  "shadow": "k",
+  "shadow_offset": [0, 3]
+ },
+ "spacing": 1
+}

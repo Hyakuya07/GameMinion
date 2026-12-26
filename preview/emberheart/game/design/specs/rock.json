@@ -1,0 +1,27 @@
+{
+ "kind": "sprite",
+ "name": "rock",
+ "size": [20, 16],
+ "outline": "k",
+ "repeats": true,
+ "parts": {
+  "r": {
+   "at": [2, 2],
+   "rows": [
+    ".....bcccb......",
+    "...bbccccbbb....",
+    "..bbccwccbbbba..",
+    ".bbbccccbbbbaa..",
+    ".bbbbccbbbbbaaa.",
+    "bbbbbbbbbbbaaaa.",
+    "bbbbbbbbabbaaaoa",
+    "abbbbbbaabaaaooa",
+    "aabbbbaaaaaaoooo",
+    ".aaaaaaaaaooooo.",
+    "..oaaoooooooo..."
+   ]
+  }
+ },
+ "family": "rock",
+ "footprint": [16, 8]
+}

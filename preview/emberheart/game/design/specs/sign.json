@@ -1,0 +1,27 @@
+{
+ "kind": "sprite",
+ "name": "sign",
+ "size": [18, 20],
+ "outline": "k",
+ "repeats": false,
+ "parts": {
+  "post": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [8, 9, 3, 10], "color": "m"},
+    {"type": "rect", "box": [8, 9, 1, 10], "color": "M"}
+   ]
+  },
+  "board": {
+   "at": [0, 0],
+   "shapes": [
+    {"type": "rect", "box": [2, 3, 14, 8], "color": "M"},
+    {"type": "line", "points": [[2, 3], [15, 3]], "color": "n"},
+    {"type": "line", "points": [[2, 10], [15, 10]], "color": "m"},
+    {"type": "line", "points": [[4, 5], [12, 5]], "color": "m"},
+    {"type": "line", "points": [[4, 7], [9, 7]], "color": "m"}
+   ]
+  }
+ },
+ "footprint": [6, 4]
+}

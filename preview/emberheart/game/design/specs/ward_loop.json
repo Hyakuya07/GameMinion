@@ -1,0 +1,57 @@
+{
+ "kind": "effect",
+ "name": "ward_loop",
+ "size": [36, 40],
+ "loop": true,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 120,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 2, "color": "P", "squash": 1},
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 1, "color": "p", "squash": 1},
+      {"type": "line", "points": [[9, 12], [13, 8]], "color": "w", "width": 2}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 120,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 2, "color": "P", "squash": 1},
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 1, "color": "i", "squash": 1},
+      {"type": "line", "points": [[14, 8], [20, 7]], "color": "w", "width": 2}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 120,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 2, "color": "P", "squash": 1},
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 1, "color": "p", "squash": 1},
+      {"type": "line", "points": [[22, 8], [27, 12]], "color": "w", "width": 2}
+     ]
+    }
+   }
+  },
+  {
+   "ms": 120,
+   "parts": {
+    "fx": {
+     "shapes": [
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 2, "color": "O", "squash": 1},
+      {"type": "ring", "center": [18, 20], "radius": 15, "width": 1, "color": "p", "squash": 1},
+      {"type": "line", "points": [[28, 24], [25, 29]], "color": "i", "width": 2}
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "sprite",
+ "name": "heart_empty",
+ "size": [8, 8],
+ "outline": null,
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "h": {"at": [0, 0], "rows": [".kk.kk..", "kllkllk.", "klllllk.", "klllllk.", ".klllk..", "..klk...", "...k...."]}
+ }
+}

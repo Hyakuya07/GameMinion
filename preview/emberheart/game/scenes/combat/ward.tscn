@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/spells/ward.gd" id="s"]
+[ext_resource type="SpriteFrames" path="res://assets/effects/ward_loop.tres" id="art"]
+
+[node name="Ward" type="Node2D"]
+script = ExtResource("s")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("art")
+autoplay = "default"

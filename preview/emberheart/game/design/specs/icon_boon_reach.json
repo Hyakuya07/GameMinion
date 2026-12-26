@@ -1,0 +1,48 @@
+{
+ "kind": "sprite",
+ "name": "icon_boon_reach",
+ "size": [16, 16],
+ "outline": "k",
+ "repeats": false,
+ "footprint": null,
+ "parts": {
+  "a": {
+   "at": [2, 2],
+   "rows": [
+    ".........bcw",
+    "........bcwb",
+    ".......bcwb.",
+    "......bcwb..",
+    ".....bcwb...",
+    "n...bcwb....",
+    "nn.bcwb.....",
+    ".nncwb......",
+    "..nnb.......",
+    ".MMnn.......",
+    "MM..nn......",
+    "M..........."
+   ]
+  },
+  "z": {
+   "at": [1, 1],
+   "shapes": [
+    {
+     "type": "pixels",
+     "points": [
+      [1, 4, "w"],
+      [2, 2, "w"],
+      [4, 1, "w"],
+      [6, 0, "w"],
+      [13, 7, "w"],
+      [12, 9, "w"],
+      [11, 11, "w"],
+      [9, 13, "w"],
+      [0, 6, "p"],
+      [13, 5, "p"]
+     ]
+    }
+   ]
+  }
+ },
+ "family": "icon_boon"
+}

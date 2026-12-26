@@ -1,0 +1,80 @@
+{
+ "kind": "character",
+ "name": "maren",
+ "size": [32, 32],
+ "outline": "k",
+ "views": {
+  "down": {
+   "parts": {
+    "robe": {
+     "at": [9, 16],
+     "rows": [
+      "..PPPPPPPPPP..",
+      ".PpppPPPPppPP.",
+      "PPppPPYYPPpPPP",
+      "PPpPPPYyPPPPPP",
+      "3PPPPPPPPPPPP3",
+      ".PPpPPPPPPPOO.",
+      ".PPpPPPPPPPOO.",
+      ".PPpPPPPPPPPO.",
+      ".PPpPPPPPPPPO.",
+      "PPPpPPPPPPPPOO",
+      "PPpPPPPPPPPPOO",
+      "YYYYYYYYYYYYYy"
+     ]
+    },
+    "head": {
+     "at": [9, 4],
+     "rows": [
+      "....cwwwcc....",
+      "..cwwwwwwwcc..",
+      ".cwwwwwwwwwcb.",
+      ".cwwccccccwcb.",
+      ".cw333333333b.",
+      ".cb3kk33kk3cb.",
+      ".cb3kP33kP3cb.",
+      ".cb323333233b.",
+      ".cb333223333b.",
+      ".bcb333333bcb.",
+      "..bcc3333ccb..",
+      "...bcccccbb..."
+     ]
+    },
+    "staff": {
+     "at": [24, 10],
+     "rows": [
+      "yYy",
+      "YwY",
+      "yYy",
+      ".m.",
+      ".M.",
+      ".M.",
+      ".M.",
+      ".m.",
+      ".M.",
+      ".M.",
+      ".M.",
+      ".M.",
+      ".m.",
+      ".M.",
+      ".M.",
+      ".M.",
+      ".M.",
+      ".m."
+     ]
+    }
+   }
+  }
+ },
+ "animations": {
+  "idle": {
+   "loop": true,
+   "frames": [
+    {"ms": 500},
+    {"ms": 400, "move": {"head": [0, 1]}},
+    {"ms": 500, "move": {"head": [0, 1], "staff": [0, 0]}},
+    {"ms": 300}
+   ]
+  }
+ }
+}

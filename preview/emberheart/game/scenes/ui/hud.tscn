@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://b24ngs45ll8d3"]
+
+[ext_resource type="Script" uid="uid://d34jnsadgv1rs" path="res://scripts/ui/hud.gd" id="1_0mwgc"]
+[ext_resource type="FontFile" uid="uid://42namd7wcvnu" path="res://assets/fonts/pixel.fnt" id="5_0h1do"]
+[ext_resource type="Texture2D" uid="uid://cbppdq8p2x5ct" path="res://assets/sprites/boss_under.png" id="6_4d46k"]
+[ext_resource type="Texture2D" uid="uid://b0twjedipt85e" path="res://assets/sprites/boss_lag.png" id="7_erw67"]
+[ext_resource type="Texture2D" uid="uid://cq5rc6m0v0ng6" path="res://assets/sprites/boss_over.png" id="8_gonto"]
+[ext_resource type="Texture2D" uid="uid://du5pisupt8a7f" path="res://assets/sprites/boss_fill.png" id="9_cwdlq"]
+
+[ext_resource type="Script" path="res://scripts/ui/mana_bar.gd" id="mana"]
+[ext_resource type="Script" path="res://scripts/ui/spell_bar.gd" id="spells"]
+
+[node name="Hud" type="CanvasLayer" unique_id=701157507]
+layer = 5
+script = ExtResource("1_0mwgc")
+
+[node name="Hearts" type="HBoxContainer" parent="." unique_id=2077464535]
+offset_left = 6.0
+offset_top = 5.0
+offset_right = 66.0
+offset_bottom = 13.0
+theme_override_constants/separation = 1
+
+[node name="Mana" type="Control" parent="." unique_id=527099421]
+offset_left = 5.0
+offset_top = 16.0
+offset_right = 85.0
+offset_bottom = 24.0
+mouse_filter = 2
+script = ExtResource("mana")
+
+[node name="Spells" type="Control" parent="."]
+offset_top = 157.0
+offset_right = 320.0
+offset_bottom = 177.0
+mouse_filter = 2
+script = ExtResource("spells")
+
+[node name="Place" type="Label" parent="." unique_id=1559102492]
+offset_left = 194.0
+offset_top = 4.0
+offset_right = 314.0
+offset_bottom = 27.0
+theme_override_fonts/font = ExtResource("5_0h1do")
+theme_override_font_sizes/font_size = 9
+horizontal_alignment = 2
+
+[node name="Keys" type="Label" parent="." unique_id=902306120]
+offset_left = 71.0
+offset_top = 162.0
+offset_right = 293.0
+offset_bottom = 174.0
+theme_override_fonts/font = ExtResource("5_0h1do")
+theme_override_font_sizes/font_size = 9
+text = "KEYS"
+horizontal_alignment = 1
+
+[node name="Boss" type="Control" parent="." unique_id=1334805044]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 74.0
+offset_top = 148.0
+offset_right = 246.0
+offset_bottom = 178.0
+mouse_filter = 2
+
+[node name="Name" type="Label" parent="Boss" unique_id=2107023908]
+layout_mode = 0
+offset_right = 172.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("5_0h1do")
+theme_override_font_sizes/font_size = 9
+horizontal_alignment = 1
+
+[node name="Lag" type="TextureProgressBar" parent="Boss" unique_id=1648702995]
+layout_mode = 0
+offset_top = 13.0
+offset_right = 172.0
+offset_bottom = 25.0
+step = 0.0
+value = 100.0
+texture_under = ExtResource("6_4d46k")
+texture_progress = ExtResource("7_erw67")
+texture_progress_offset = Vector2(6, 4)
+
+[node name="Bar" type="TextureProgressBar" parent="Boss" unique_id=1658656483]
+layout_mode = 0
+offset_top = 13.0
+offset_right = 172.0
+offset_bottom = 25.0
+step = 0.0
+value = 100.0
+texture_over = ExtResource("8_gonto")
+texture_progress = ExtResource("9_cwdlq")
+texture_progress_offset = Vector2(6, 4)

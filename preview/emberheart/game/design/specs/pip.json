@@ -1,0 +1,53 @@
+{
+ "kind": "character",
+ "name": "pip",
+ "size": [32, 32],
+ "outline": "k",
+ "views": {
+  "down": {
+   "parts": {
+    "legs": {"at": [12, 26], "rows": ["abb.bba", "abb.bba", "mMM.MMm", "lmm.mml"]},
+    "body": {
+     "at": [10, 19],
+     "rows": [
+      ".yYYYYYYYy.",
+      "yYYyYYYyYYy",
+      "yYYYYYYYYYy",
+      "3yYYmmmYYy3",
+      "3yYYmnmYYy3",
+      ".yYYYYYYYy.",
+      ".yyyyyyyyy."
+     ]
+    },
+    "head": {
+     "at": [9, 8],
+     "rows": [
+      "....llll.l...",
+      "..lljjjjll...",
+      ".ljjJJjjjjll.",
+      ".ljJjjjjjjjl.",
+      ".ljjj3jj3jjl.",
+      ".lj33333333l.",
+      "..3kw33kw332.",
+      "..3kk33kk332.",
+      "..q33333333..",
+      "...3333q33...",
+      "....23332...."
+     ]
+    }
+   }
+  }
+ },
+ "animations": {
+  "idle": {
+   "loop": true,
+   "frames": [
+    {"ms": 350},
+    {"ms": 120, "move": {"head": [0, 1], "body": [0, 1]}},
+    {"ms": 120, "all": [0, -2]},
+    {"ms": 120, "move": {"head": [0, 1]}},
+    {"ms": 700}
+   ]
+  }
+ }
+}

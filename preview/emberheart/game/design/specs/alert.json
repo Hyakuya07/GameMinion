@@ -1,0 +1,22 @@
+{
+ "kind": "effect",
+ "name": "alert",
+ "size": [10, 16],
+ "loop": false,
+ "outline": null,
+ "frames": [
+  {
+   "ms": 50,
+   "parts": {"m": {"at": [3, 6], "rows": ["kkkk", "kYYk", "kYYk", "kYYk", "kyyk", "kkkk", "kYYk", "kkkk"]}}
+  },
+  {
+   "ms": 60,
+   "parts": {"m": {"at": [3, 2], "rows": ["kkkk", "kYYk", "kYYk", "kYYk", "kyyk", "kkkk", "kYYk", "kkkk"]}}
+  },
+  {
+   "ms": 280,
+   "parts": {"m": {"at": [3, 3], "rows": ["kkkk", "kYYk", "kYYk", "kYYk", "kyyk", "kkkk", "kYYk", "kkkk"]}}
+  },
+  {"ms": 60, "parts": {"m": {"at": [4, 3], "rows": ["YY", "YY", "..", "YY"]}}}
+ ]
+}

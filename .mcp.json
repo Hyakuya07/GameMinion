@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gameminion": {
+      "command": "uv",
+      "args": ["run", "--project", "tools/gameminion", "python", "tools/gameminion/server.py"]
+    }
+  }
+}

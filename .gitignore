@@ -1,0 +1,12 @@
+# Godot engine binaries (download separately)
+Godot_v*.exe
+.godot/
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+# Local output
+previews/
+build/
+.claude/settings.local.json
+.playtest/

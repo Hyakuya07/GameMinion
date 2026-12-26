@@ -1,0 +1,16 @@
+[project]
+name = "gameminion"
+version = "0.1.0"
+description = "One MCP server for agents that make 16-bit RPGs: art, Godot editing, playtesting and design advice"
+requires-python = ">=3.13,<3.14"
+dependencies = ["mcp==2.4.1", "pillow>=12,<13", "numpy>=2.3,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

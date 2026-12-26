@@ -12,6 +12,7 @@ Godot_v4.8-*.exe          Engine binaries (not in git)
 preview/emberheart/       Emberheart, a game a fresh agent made with GameMinion
   PROMPT.md               Everything the agent was told
   REPORT.md               The agent's own report, and what was checked afterwards
+  HISTORY.json            Every tool call the agent made and what came back, masked and shortened
   build/                  Exported game (not in git)
   game/                   The Godot 4.8 project (320x180, pixel-art settings)
     addons/godot_ai/      Godot AI plugin 4.6.2 (third-party, MIT)

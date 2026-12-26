@@ -82,9 +82,11 @@ Then we gave that arena, code and art included, to a fresh Claude Opus 5.6 agent
 
 It also tested its own work: 658 automatic checks, and a bot that finished 15 of 16 full runs. It found and fixed problems such as fights that were too short and two spells that were far too strong. We repeated those checks and got the same results.
 
+For developers, `HISTORY.json` holds the whole build in order: the brief, each tool call and what came back. Personal details are masked, long results are shortened, and the agent's private reasoning is left out.
+
 What it isn't: polished by people. Nobody had played it through by hand when this was written, the sound effects were made by an agent that can't hear, and there's no music.
 
-**[Read the exact prompt](preview/emberheart/PROMPT.md)** · **[Read the agent's report](preview/emberheart/REPORT.md)** · **[Play it](#play-emberheart)**
+**[Read the exact prompt](preview/emberheart/PROMPT.md)** · **[Read the agent's report](preview/emberheart/REPORT.md)** · **[See every step it took](preview/emberheart/HISTORY.json)** · **[Play it](#play-emberheart)**
 
 ## It makes the art too
 
